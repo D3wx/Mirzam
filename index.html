@@ -1,76 +1,590 @@
-<!doctype html>
+
+<!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="مرزم للاستثمار ش.ش.و | MIRZAM INVESTMENT S.P.C. | المقاولات والتصاميم والاستيراد والتصدير في سلطنة عُمان والعراق.">
-<meta name="theme-color" content="#081a30">
-<title>مرزم للاستثمار | MIRZAM INVESTMENT</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#0b192b">
+<meta name="description" content="مرزم للاستثمار ش.ش.و | المقاولات والإنشاءات والتصاميم والاستيراد والتصدير">
+<title>MIRZAM INVESTMENT | مرزم للاستثمار</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
 <style>
-:root{--navy:#071a30;--navy2:#102a47;--gold:#c79a4a;--gold2:#e6c47c;--ivory:#f5f1e8;--ink:#172438;--muted:#647184;--line:rgba(199,154,74,.24);--white:#fff;--shadow:0 22px 60px rgba(4,17,33,.16)}
-*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}body{margin:0;font-family:Tahoma,Arial,sans-serif;color:var(--ink);background:#fbfaf7;line-height:1.75}a{color:inherit;text-decoration:none}button{font:inherit}.wrap{width:min(1240px,92%);margin:auto}.top{position:sticky;top:0;z-index:50;background:rgba(7,26,48,.96);backdrop-filter:blur(18px);border-bottom:1px solid var(--line);color:#fff}.nav{height:84px;display:flex;align-items:center;justify-content:space-between;gap:22px}.brand{display:flex;align-items:center;gap:12px;min-width:210px}.brand-mark{width:48px;height:48px;border:1px solid var(--gold);border-radius:50%;display:grid;place-items:center;color:var(--gold2);font: bold 29px Georgia,serif;box-shadow:inset 0 0 0 4px rgba(199,154,74,.08)}.brand-name{font:600 20px Georgia,serif;letter-spacing:3px;display:block;line-height:1.15}.brand-sub{display:block;color:var(--gold2);font-size:9px;letter-spacing:3px}.navlinks{display:flex;align-items:center;gap:22px;font-size:13px;color:#e8edf4}.navlinks a{position:relative;white-space:nowrap}.navlinks a:after{content:"";position:absolute;bottom:-9px;right:0;width:0;height:2px;background:var(--gold2);transition:.25s}.navlinks a:hover:after{width:100%}.navtools{display:flex;gap:6px;align-items:center}.lang{border:1px solid rgba(230,196,124,.35);background:transparent;color:#fff;padding:8px 10px;border-radius:20px;cursor:pointer;font-size:12px}.lang.active,.lang:hover{background:var(--gold);color:var(--navy);border-color:var(--gold)}.hamb{display:none;background:transparent;border:1px solid var(--line);color:#fff;border-radius:8px;padding:8px 11px;font-size:20px}
-.hero{min-height:640px;position:relative;isolation:isolate;display:flex;align-items:center;color:#fff;background:linear-gradient(90deg,rgba(4,17,32,.94) 0%,rgba(4,17,32,.75) 40%,rgba(4,17,32,.08) 100%),url('assets/oman-villa-hero.jpg') center/cover}.hero:before{content:"";position:absolute;inset:auto 0 0;height:7px;background:linear-gradient(90deg,transparent,var(--gold),var(--gold2),transparent);z-index:-1}.hero:after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 75% 45%,transparent 0 30%,rgba(4,17,32,.24) 75%);z-index:-1}.hero-inner{padding:90px 0 100px}.eyebrow{color:var(--gold2);font-size:12px;letter-spacing:3px;font-weight:bold}.hero h1{font-size:clamp(38px,5.3vw,70px);line-height:1.2;max-width:720px;margin:16px 0 18px}.hero p{max-width:610px;color:#e4e9ef;font-size:17px;margin:0}.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:13px 22px;border-radius:5px;font-weight:bold;border:1px solid var(--gold);transition:.25s}.btn.gold{background:linear-gradient(135deg,var(--gold2),var(--gold));color:var(--navy);border:0}.btn.ghost{color:#fff;background:rgba(255,255,255,.04)}.btn:hover{transform:translateY(-3px);box-shadow:0 12px 25px rgba(0,0,0,.18)}.hero-meta{display:flex;gap:24px;margin-top:50px;color:#dce4ed;font-size:12px;flex-wrap:wrap}.hero-meta span{display:flex;align-items:center;gap:8px}.hero-meta i{width:6px;height:6px;background:var(--gold2);border-radius:50%}
-.sectorbar{background:var(--navy);color:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}.sectorgrid{display:grid;grid-template-columns:repeat(4,1fr)}.sector{padding:24px 14px;text-align:center;border-inline-start:1px solid var(--line)}.sector:last-child{border:0}.sector b{display:block;color:var(--gold2);font-size:25px;font-weight:400;margin-bottom:3px}.sector strong{display:block;font-size:14px}.sector small{display:block;color:#b6c2d0;font-size:11px;letter-spacing:.3px}
-.section{padding:92px 0}.section.ivory{background:var(--ivory)}.section.navy{background:var(--navy);color:#fff}.head{display:flex;align-items:end;justify-content:space-between;gap:25px;margin-bottom:38px}.head h2{font-size:clamp(28px,3vw,40px);line-height:1.25;margin:0;color:var(--navy)}.navy .head h2{color:#fff}.head p{max-width:550px;color:var(--muted);margin:0;font-size:14px}.navy .head p{color:#c4cfdb}.kicker{color:#a87b31;font-size:11px;letter-spacing:2px;font-weight:bold;margin-bottom:9px}.goldline{width:66px;height:3px;background:var(--gold);margin-top:15px}.about{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center}.about-visual{position:relative;min-height:430px}.about-visual img{width:100%;height:430px;object-fit:cover;box-shadow:var(--shadow)}.about-visual:after{content:"";position:absolute;inset:18px -18px -18px 18px;border:1px solid var(--gold);z-index:-1}.about-copy h2{font-size:38px;line-height:1.3;color:var(--navy);margin:0 0 18px}.about-copy p{color:#59677a}.about-quote{margin-top:25px;padding-inline-start:18px;border-inline-start:3px solid var(--gold);color:#9b742f;font:italic 20px Georgia,serif}
-.services{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.service{background:#fff;border:1px solid #e7e0d3;padding:25px 22px;min-height:205px;transition:.3s;position:relative;overflow:hidden}.service:before{content:"";position:absolute;inset:auto 0 0;height:3px;background:var(--gold);transform:scaleX(0);transform-origin:right;transition:.3s}.service:hover{transform:translateY(-7px);box-shadow:var(--shadow)}.service:hover:before{transform:scaleX(1)}.service-icon{font-size:28px;color:var(--gold);margin-bottom:12px}.service h3{margin:0 0 8px;color:var(--navy);font-size:17px}.service p{margin:0;color:var(--muted);font-size:13px}
-.filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:25px}.filter{background:transparent;border:1px solid rgba(230,196,124,.38);color:#e8edf4;padding:8px 15px;cursor:pointer;font-size:12px;transition:.2s}.filter.active,.filter:hover{background:var(--gold);color:var(--navy);border-color:var(--gold)}.projects{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.project{background:#fff;color:var(--ink);overflow:hidden;box-shadow:0 10px 35px rgba(0,0,0,.14);transition:.3s}.project:hover{transform:translateY(-6px)}.project.hide{display:none}.project-img{height:240px;overflow:hidden;position:relative;background:#d9d4c9}.project-img img{width:100%;height:100%;object-fit:cover;transition:transform .7s}.project:hover .project-img img{transform:scale(1.05)}.project-tag{position:absolute;top:14px;inset-inline-start:14px;background:rgba(7,26,48,.88);color:var(--gold2);padding:5px 10px;font-size:10px}.project-body{padding:19px 20px 22px}.project-loc{font-size:10px;color:#9a712f;letter-spacing:.5px}.project h3{margin:6px 0;color:var(--navy);font-size:18px}.project p{font-size:13px;color:var(--muted);margin:0 0 15px}.more{border:0;border-bottom:1px solid var(--gold);padding:0 0 4px;background:transparent;color:#966b25;font-weight:bold;cursor:pointer;font-size:12px}.concept-note{margin:25px 0 0;color:#bdc8d5;font-size:11px;line-height:1.8;border-top:1px solid var(--line);padding-top:15px}
-.villa-detail{display:grid;grid-template-columns:1fr 1fr;gap:20px;align-items:stretch;margin-top:28px}.detail-image{background:#fff;padding:8px;min-height:260px}.detail-image img{width:100%;height:100%;max-height:340px;object-fit:cover}.phases{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}.phase{background:rgba(255,255,255,.055);border:1px solid var(--line);padding:17px 14px}.phase span{color:var(--gold2);font:24px Georgia,serif}.phase strong{display:block;font-size:13px;margin-top:8px}.phase small{display:block;color:#bdc8d5;font-size:10px}.plan-label{font-size:12px;color:var(--gold2);margin:0 0 12px}
-.approach{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.approach-card{border:1px solid var(--line);padding:27px;background:rgba(255,255,255,.035)}.approach-card .num{color:var(--gold2);font:30px Georgia,serif}.approach-card h3{color:var(--gold2);margin:9px 0}.approach-card p{color:#c4cfdb;font-size:13px;margin:0}
-.contact{display:grid;grid-template-columns:1fr 1fr;gap:30px}.contact-card{border:1px solid #e5dece;background:#fff;padding:28px}.contact-card h3{color:var(--navy);margin:0 0 15px}.contact-row{padding:12px 0;border-bottom:1px solid #eee8dd;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:14px}.contact-row:last-child{border:0}.contact-row span{color:var(--muted)}.contact-row a{color:#98702f;font-weight:bold;direction:ltr}.footer{background:#041224;color:#dbe3ee;padding:35px 0;border-top:1px solid var(--line)}.footer-inner{display:flex;justify-content:space-between;align-items:center;gap:25px;flex-wrap:wrap}.footer p{margin:0;color:#aeb9c8;font-size:12px}.disclaimer{font-size:10px;color:#9eabb9;margin-top:12px;max-width:700px}
-.modal{position:fixed;inset:0;z-index:100;background:rgba(2,12,24,.78);display:none;align-items:center;justify-content:center;padding:20px}.modal.open{display:flex}.modal-panel{width:min(680px,100%);background:#fbfaf7;color:var(--ink);padding:30px;position:relative;border-top:4px solid var(--gold);box-shadow:0 30px 90px rgba(0,0,0,.35)}.modal-close{position:absolute;top:12px;inset-inline-end:14px;border:0;background:transparent;font-size:26px;color:var(--navy);cursor:pointer}.modal-panel h3{font-size:25px;color:var(--navy);margin:4px 30px 12px 0}.modal-panel p{color:#566477}.modal-panel .modal-stage{padding:12px 0;border-top:1px solid #e8e1d5;font-size:13px}.reveal{opacity:0;transform:translateY(22px);transition:opacity .7s,transform .7s}.reveal.visible{opacity:1;transform:none}.ltr{direction:ltr;unicode-bidi:embed}
-[dir="ltr"] .hero{background-image:linear-gradient(270deg,rgba(4,17,32,.94) 0%,rgba(4,17,32,.75) 40%,rgba(4,17,32,.08) 100%),url('assets/oman-villa-hero.jpg')}[dir="ltr"] .about-visual:after{inset:18px 18px -18px -18px}[dir="ltr"] .service:before{transform-origin:left}
-@media(max-width:1000px){.navlinks{gap:12px}.brand{min-width:170px}.navlinks a{font-size:11px}.services{grid-template-columns:repeat(2,1fr)}.projects{grid-template-columns:repeat(2,1fr)}}
-@media(max-width:720px){.nav{height:72px}.brand{min-width:0}.brand-mark{width:41px;height:41px}.brand-name{font-size:17px}.navlinks{display:none;position:absolute;top:72px;right:0;left:0;background:var(--navy);padding:20px 5%;flex-direction:column;align-items:stretch;border-bottom:1px solid var(--gold)}.navlinks.open{display:flex}.navlinks a{padding:8px;font-size:14px}.hamb{display:block}.lang{padding:7px 8px;font-size:11px}.hero{min-height:590px;background-position:58% center}.hero-inner{padding:75px 0}.hero h1{font-size:40px}.hero p{font-size:14px}.hero-meta{margin-top:32px;gap:14px}.sectorgrid{grid-template-columns:repeat(2,1fr)}.sector{border-bottom:1px solid var(--line)}.section{padding:65px 0}.head{display:block}.head p{margin-top:14px}.about,.contact,.villa-detail{grid-template-columns:1fr;gap:35px}.about-visual{min-height:280px;order:2}.about-visual img{height:280px}.about-copy h2{font-size:30px}.services{gap:10px}.service{padding:18px 15px;min-height:190px}.projects{grid-template-columns:1fr}.project-img{height:230px}.phases{grid-template-columns:repeat(2,1fr)}.approach{grid-template-columns:1fr}.footer-inner{align-items:flex-start;flex-direction:column}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.reveal{opacity:1;transform:none;transition:none}*{transition:none!important}}
+:root {
+  --navy:#0b192b;
+  --navy2:#142941;
+  --gold:#c9a45b;
+  --gold2:#e6ca8b;
+  --ivory:#f6f3eb;
+  --white:#fff;
+  --ink:#172536;
+  --muted:#75808d;
+  --line:rgba(201,164,91,.28);
+  --serif:Georgia,serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{margin:0;background:var(--ivory);color:var(--ink);font-family:"Cairo",sans-serif}
+body[lang="en"]{font-family:Inter,sans-serif}
+a{text-decoration:none;color:inherit}
+button{font:inherit;cursor:pointer}
+img{display:block;width:100%;object-fit:cover}
+.container{width:min(1180px,90%);margin:auto}
+.gold{color:var(--gold)}
+.eyebrow{font-size:12px;letter-spacing:3px;color:var(--gold);font-weight:700}
+.section{padding:105px 0}
+.section-head{display:flex;justify-content:space-between;align-items:end;gap:25px;margin-bottom:42px}
+.section-head h2{font-size:clamp(30px,4vw,46px);margin:12px 0 0;color:var(--navy);line-height:1.35}
+.section-head p{max-width:440px;color:var(--muted);line-height:2;margin:0}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:12px;padding:15px 25px;border:1px solid var(--gold);transition:.3s;font-weight:700}
+.btn-gold{background:var(--gold);color:var(--navy)}
+.btn-gold:hover{background:var(--gold2);transform:translateY(-3px)}
+.btn-outline{color:white}
+.btn-outline:hover{background:var(--gold);color:var(--navy)}
+/* Navigation */
+.topbar{height:88px;background:var(--navy);color:white;position:sticky;top:0;z-index:50;border-bottom:1px solid var(--line)}
+.nav{height:100%;display:flex;align-items:center;justify-content:space-between;gap:25px}
+.brand{display:flex;align-items:center;gap:13px;flex-shrink:0}
+.brand-mark{width:46px;height:46px;border:1px solid var(--gold);display:grid;place-items:center;color:var(--gold);font:30px var(--serif);border-radius:50%}
+.brand-name strong{font:700 22px var(--serif);letter-spacing:4px;display:block}
+.brand-name small{color:var(--gold);font-size:10px;letter-spacing:4px}
+.nav-links{display:flex;align-items:center;gap:28px;font-size:13px;color:#e2e6eb}
+.nav-links a{transition:.2s}
+.nav-links a:hover{color:var(--gold)}
+.nav-actions{display:flex;align-items:center;gap:12px}
+.lang{background:transparent;border:1px solid var(--gold);color:var(--gold);padding:10px 12px;font-size:11px;letter-spacing:1px}
+.menu-btn{display:none;background:none;color:white;border:0;font-size:25px}
+/* Hero */
+.hero{min-height:690px;background:linear-gradient(90deg,rgba(6,19,34,.94),rgba(8,24,42,.70)),url('https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=2000&q=85') center/cover;display:flex;align-items:center;color:white;position:relative}
+.hero:after{content:"";position:absolute;bottom:0;left:0;width:100%;height:4px;background:var(--gold)}
+.hero-content{max-width:750px;padding:100px 0;position:relative;z-index:1}
+.hero h1{font-size:clamp(42px,6.5vw,78px);line-height:1.25;margin:24px 0;font-weight:700}
+.hero h1 span{color:var(--gold2)}
+.hero p{max-width:620px;color:#d2d9e1;line-height:2.1;font-size:16px;margin-bottom:35px}
+.hero-buttons{display:flex;gap:14px;flex-wrap:wrap}
+.hero-note{margin-top:75px;color:#b9c2cc;font-size:11px;letter-spacing:3px}
+/* Stats */
+.stats{background:var(--navy);color:white;padding:38px 0}
+.stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:25px}
+.stat{border-inline-start:1px solid var(--line);padding-inline-start:25px}
+.stat strong{font:34px var(--serif);color:var(--gold);display:block}
+.stat span{font-size:12px;color:#c3cbd4}
+/* About */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center}
+.about-photo{height:490px;position:relative}
+.about-photo img{height:100%}
+.photo-label{position:absolute;bottom:22px;inset-inline-start:-20px;background:var(--gold);color:var(--navy);padding:20px 25px;font-weight:700}
+.about-copy h2{font-size:43px;line-height:1.4;color:var(--navy);margin:16px 0}
+.about-copy p{color:#687584;line-height:2.1;font-size:14px}
+.about-values{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:30px}
+.value{border-top:1px solid var(--line);padding-top:15px}
+.value strong{color:var(--navy);display:block}
+.value span{color:var(--muted);font-size:12px}
+/* Services */
+.services{background:#eeece5}
+.services-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:#d9d5cb;border:1px solid #d9d5cb}
+.service{background:var(--ivory);padding:32px 28px;min-height:220px;transition:.3s}
+.service:hover{background:var(--navy);color:white}
+.service-number{font:26px var(--serif);color:var(--gold)}
+.service h3{font-size:19px;margin:23px 0 10px}
+.service p{font-size:12px;line-height:2;color:var(--muted)}
+.service:hover p{color:#c2cbd5}
+/* Projects */
+.projects{background:var(--navy);color:white}
+.projects .section-head h2{color:white}
+.projects .section-head p{color:#b5c0cb}
+.filters{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:30px}
+.filter{background:transparent;border:1px solid #425267;color:#d9e0e8;padding:10px 19px;font-size:12px}
+.filter.active,.filter:hover{background:var(--gold);border-color:var(--gold);color:var(--navy)}
+.projects-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.project-card{background:#142941;overflow:hidden;transition:.35s}
+.project-card:hover{transform:translateY(-7px)}
+.project-image{height:235px;position:relative;overflow:hidden}
+.project-image img{height:100%;transition:.6s}
+.project-card:hover .project-image img{transform:scale(1.06)}
+.project-tag{position:absolute;top:15px;inset-inline-start:15px;background:var(--gold);color:var(--navy);font-size:10px;padding:7px 12px}
+.project-info{padding:23px}
+.project-info small{color:var(--gold);font-size:11px}
+.project-info h3{font-size:18px;margin:10px 0}
+.project-info p{font-size:12px;color:#bdc8d3;line-height:2;min-height:48px}
+.project-link{border-top:1px solid #34465a;padding-top:14px;color:var(--gold);font-size:12px;display:inline-block;margin-top:10px}
+/* Process */
+.process-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:25px}
+.process-item{border-top:2px solid var(--gold);padding-top:20px}
+.process-item strong{font:38px var(--serif);color:var(--gold)}
+.process-item h3{font-size:17px;color:var(--navy)}
+.process-item p{font-size:12px;color:var(--muted);line-height:2}
+/* Import */
+.import{background:#eae7df}
+.import-grid{display:grid;grid-template-columns:1fr 1fr;gap:55px;align-items:center}
+.import-photo{height:420px}
+.import-photo img{height:100%}
+.import-copy h2{font-size:40px;color:var(--navy);line-height:1.4}
+.import-copy p{line-height:2;color:var(--muted);font-size:14px}
+.import-points{display:grid;grid-template-columns:1fr 1fr;gap:15px;margin-top:25px}
+.import-point{border-inline-start:2px solid var(--gold);padding-inline-start:14px;font-size:13px;font-weight:700}
+/* Approach */
+.approach{background:var(--navy);color:white}
+.approach .section-head h2{color:white}
+.approach .section-head p{color:#b5c0cb}
+.approach-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.approach-card{border:1px solid #35465b;padding:28px}
+.approach-card h3{color:var(--gold)}
+.approach-card p{font-size:12px;color:#c1cbd5;line-height:2}
+/* Contact */
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:60px}
+.contact-copy h2{font-size:42px;color:var(--navy)}
+.contact-copy p{color:var(--muted);line-height:2}
+.contact-details{margin-top:30px;display:grid;gap:17px}
+.contact-detail{border-bottom:1px solid #ddd6c8;padding-bottom:15px}
+.contact-detail small{display:block;color:var(--gold);font-size:11px}
+.contact-detail strong{color:var(--navy)}
+.contact-card{background:var(--navy);padding:35px;color:white}
+.contact-card h3{font-size:24px;margin-top:0}
+.contact-card input,.contact-card textarea,.contact-card select{width:100%;padding:14px;margin:8px 0 15px;background:#172c43;border:1px solid #43536a;color:white;font:inherit;font-size:13px}
+.contact-card textarea{height:110px;resize:vertical}
+.contact-card label{font-size:12px;color:#d6dce3}
+/* Footer */
+footer{background:#071321;color:white;padding:45px 0 25px}
+.footer-top{display:flex;justify-content:space-between;gap:35px;align-items:center;padding-bottom:30px;border-bottom:1px solid #29384a}
+.footer-top p{font-size:12px;color:#aeb9c5}
+.footer-bottom{display:flex;justify-content:space-between;gap:20px;padding-top:23px;color:#9ba8b6;font-size:11px}
+/* Animations */
+.reveal{opacity:0;transform:translateY(25px);transition:opacity .8s,transform .8s}
+.reveal.visible{opacity:1;transform:none}
+[dir="ltr"] .hero-content{margin-inline-start:0}
+[dir="ltr"] .hero{text-align:left}
+[dir="ltr"] .about-copy{text-align:left}
+[dir="ltr"] .section-head{text-align:left}
+[dir="ltr"] .nav-links{gap:22px}
+[dir="rtl"] .section-head{ text-align:right }
+[dir="rtl"] .about-copy{text-align:right}
+@media(max-width:900px){
+ .nav-links{display:none;position:absolute;top:88px;left:0;right:0;background:var(--navy);padding:25px;flex-direction:column;align-items:stretch;gap:20px;border-top:1px solid var(--line)}
+ .nav-links.open{display:flex}
+ .menu-btn{display:block}
+ .about-grid,.import-grid,.contact-grid{grid-template-columns:1fr}
+ .projects-grid{grid-template-columns:repeat(2,1fr)}
+ .services-grid{grid-template-columns:repeat(2,1fr)}
+ .stats-grid{grid-template-columns:repeat(2,1fr)}
+ .process-grid{grid-template-columns:repeat(2,1fr)}
+ .approach-grid{grid-template-columns:1fr}
+}
+@media(max-width:600px){
+ .section{padding:70px 0}
+ .section-head{display:block}
+ .section-head p{margin-top:15px}
+ .brand-name strong{font-size:17px}
+ .brand-mark{width:39px;height:39px}
+ .hero{min-height:620px}
+ .hero h1{font-size:43px}
+ .hero p{font-size:14px}
+ .projects-grid,.services-grid{grid-template-columns:1fr}
+ .stats-grid{gap:22px}
+ .stat strong{font-size:27px}
+ .about-photo{height:340px}
+ .photo-label{inset-inline-start:0}
+ .process-grid{grid-template-columns:1fr 1fr}
+ .footer-top,.footer-bottom{flex-direction:column;align-items:flex-start}
+ .import-photo{height:290px}
+ .import-copy h2,.contact-copy h2{font-size:32px}
+}
 </style>
 </head>
-<body>
-<header class="top"><div class="wrap nav">
-<a class="brand" href="#home"><span class="brand-mark">M</span><span><span class="brand-name">MIRZAM</span><span class="brand-sub">INVESTMENT</span></span></a>
-<nav class="navlinks" id="navlinks"><a href="#home" data-ar="الرئيسية" data-en="Home" data-ku="سەرەتا">الرئيسية</a><a href="#about" data-ar="عن الشركة" data-en="About Us" data-ku="دەربارەی ئێمە">عن الشركة</a><a href="#services" data-ar="قطاعات أعمالنا" data-en="Our Sectors" data-ku="کەرتەکانی کارمان">قطاعات أعمالنا</a><a href="#projects" data-ar="مشاريعنا" data-en="Projects" data-ku="پڕۆژەکانمان">مشاريعنا</a><a href="#contact" data-ar="تواصل معنا" data-en="Contact" data-ku="پەیوەندیمان پێوە بکە">تواصل معنا</a></nav>
-<div class="navtools"><button class="lang active" data-lang="ar">العربية</button><button class="lang" data-lang="en">EN</button><button class="lang" data-lang="ku">کوردی</button><button class="hamb" id="hamb" aria-label="Menu">☰</button></div>
-</div></header>
+
+<body lang="ar">
+
+<header class="topbar">
+ <div class="container nav">
+  <a class="brand" href="#home">
+   <span class="brand-mark">M</span>
+   <span class="brand-name"><strong>MIRZAM</strong><small>INVESTMENT</small></span>
+  </a>
+  <nav class="nav-links" id="navLinks">
+   <a href="#home" data-t="home">الرئيسية</a>
+   <a href="#about" data-t="about">عن الشركة</a>
+   <a href="#services" data-t="services">خدماتنا</a>
+   <a href="#projects" data-t="projects">المشاريع</a>
+   <a href="#approach" data-t="approach">منهجيتنا</a>
+   <a href="#contact" data-t="contact">تواصل معنا</a>
+  </nav>
+  <div class="nav-actions">
+   <button class="lang" id="langBtn">ENGLISH</button>
+   <button class="menu-btn" id="menuBtn" aria-label="Menu">☰</button>
+  </div>
+ </div>
+</header>
+
 <main>
-<section class="hero" id="home"><div class="wrap hero-inner"><div class="eyebrow" data-ar="مرزم للاستثمار ش.ش.و" data-en="MIRZAM INVESTMENT S.P.C." data-ku="میرزام بۆ وەبەرهێنان">مرزم للاستثمار ش.ش.و</div><h1 data-ar="رؤية استثمارية، وحلول متكاملة من التصميم إلى التنفيذ" data-en="Investment Vision. Integrated Solutions from Design to Delivery." data-ku="دیدگایەکی وەبەرهێنان، چارەسەری تەواو لە دیزاینەوە تا جێبەجێکردن">رؤية استثمارية، وحلول متكاملة من التصميم إلى التنفيذ</h1><p data-ar="نعمل عبر المقاولات والتطوير والتصاميم والاستيراد والتصدير، مع اهتمام بالتخطيط المدروس وجودة التفاصيل وبناء شراكات مهنية طويلة الأمد في سلطنة عُمان والعراق." data-en="We work across contracting, development, design, import and export, with a focus on considered planning, quality in every detail, and long-term professional partnerships in Oman and Iraq." data-ku="لە بواری گرێبەست، گەشەپێدان، دیزاین، هاوردە و هەناردەدا کار دەکەین، بە گرنگیدان بە پلان‌دانانی ورد و کوالێتی و هاوبەشی پیشەیی لە عومان و عێراق.">نعمل عبر المقاولات والتطوير والتصاميم والاستيراد والتصدير، مع اهتمام بالتخطيط المدروس وجودة التفاصيل وبناء شراكات مهنية طويلة الأمد في سلطنة عُمان والعراق.</p><div class="hero-actions"><a class="btn gold" href="#projects" data-ar="استكشف مشاريعنا ←" data-en="Explore Our Projects →" data-ku="پڕۆژەکانمان ببینە ←">استكشف مشاريعنا ←</a><a class="btn ghost" href="#contact" data-ar="تواصل مع مرزم" data-en="Contact MIRZAM" data-ku="پەیوەندی بە میرزامەوە">تواصل مع مرزم</a></div><div class="hero-meta"><span><i></i><b data-ar="سلطنة عُمان" data-en="Sultanate of Oman" data-ku="سلطەنتی عومان">سلطنة عُمان</b></span><span><i></i><b data-ar="جمهورية العراق" data-en="Republic of Iraq" data-ku="کۆماری عێراق">جمهورية العراق</b></span><span><i></i><b data-ar="المقاولات · التصاميم · التجارة" data-en="Contracting · Design · Trade" data-ku="گرێبەست · دیزاین · بازرگانی">المقاولات · التصاميم · التجارة</b></span></div></div></section>
-<div class="sectorbar"><div class="wrap sectorgrid"><div class="sector"><b>01</b><strong data-ar="المقاولات والإنشاءات" data-en="Contracting & Construction" data-ku="گرێبەست و بیناسازی">المقاولات والإنشاءات</strong><small>Contracting & Construction</small></div><div class="sector"><b>02</b><strong data-ar="التصاميم والحلول الهندسية" data-en="Design & Engineering" data-ku="دیزاین و چارەسەری ئەندازیاری">التصاميم والحلول الهندسية</strong><small>Design & Engineering</small></div><div class="sector"><b>03</b><strong data-ar="الاستيراد والتصدير" data-en="Import & Export" data-ku="هاوردە و هەناردە">الاستيراد والتصدير</strong><small>Import & Export</small></div><div class="sector"><b>04</b><strong data-ar="التطوير والاستثمار" data-en="Development & Investment" data-ku="گەشەپێدان و وەبەرهێنان">التطوير والاستثمار</strong><small>Development & Investment</small></div></div></div>
-<section class="section" id="about"><div class="wrap about"><div class="about-copy reveal"><div class="kicker" data-ar="من نحن" data-en="WHO WE ARE" data-ku="ئێمە کێین">من نحن</div><h2 data-ar="نبني القيمة عبر رؤية واضحة وتنفيذ متقن" data-en="Creating Value Through Clear Vision and Considered Execution" data-ku="بە دیدگایەکی ڕوون و جێبەجێکردنی ورد بەها دروست دەکەین">نبني القيمة عبر رؤية واضحة وتنفيذ متقن</h2><p data-ar="مرزم للاستثمار ش.ش.و شركة تعمل في مجالات المقاولات والإنشاءات والتصاميم والاستيراد والتصدير. نركز على تطوير فرص الأعمال وتقديم حلول عملية متكاملة، من دراسة الفكرة والتخطيط إلى اختيار الحلول ومتابعة التنفيذ." data-en="MIRZAM INVESTMENT S.P.C. operates across contracting, construction, design, import and export. We focus on developing business opportunities and delivering integrated practical solutions, from concept study and planning to selecting solutions and overseeing execution." data-ku="میرزام بۆ وەبەرهێنان لە بواری گرێبەست، بیناسازی، دیزاین، هاوردە و هەناردەدا کار دەکات. سەرنجمان لەسەر گەشەپێدانی دەرفەتەکانی کار و پێشکەشکردنی چارەسەری تەواوە، لە بیرۆکە و پلان‌دانانەوە تا چاودێری جێبەجێکردن.">مرزم للاستثمار ش.ش.و شركة تعمل في مجالات المقاولات والإنشاءات والتصاميم والاستيراد والتصدير. نركز على تطوير فرص الأعمال وتقديم حلول عملية متكاملة، من دراسة الفكرة والتخطيط إلى اختيار الحلول ومتابعة التنفيذ.</p><p data-ar="نعمل برؤية عابرة للحدود تربط الفرص والخبرات بين سلطنة عُمان والعراق." data-en="Our cross-border outlook connects opportunities and expertise between Oman and Iraq." data-ku="بە دیدگایەکی نێوان‌وڵاتی دەرفەت و ئەزموونەکان لە نێوان عومان و عێراق پێکەوە دەبەستین.">نعمل برؤية عابرة للحدود تربط الفرص والخبرات بين سلطنة عُمان والعراق.</p><div class="about-quote" data-ar="من الفكرة إلى القيمة." data-en="From Concept to Value." data-ku="لە بیرۆکەوە بۆ بەها.">من الفكرة إلى القيمة.</div></div><div class="about-visual reveal"><img src="assets/oman-villa-render.jpg" alt="تصور معماري لفيلا سكنية في سلطنة عمان"></div></div></section>
-<section class="section ivory" id="services"><div class="wrap"><div class="head reveal"><div><div class="kicker" data-ar="مجالاتنا" data-en="WHAT WE DO" data-ku="بواری کارمان">مجالاتنا</div><h2 data-ar="قطاعات أعمالنا" data-en="Our Business Sectors" data-ku="کەرتەکانی کارمان">قطاعات أعمالنا</h2><div class="goldline"></div></div><p data-ar="مجالات مترابطة تجمع بين التنفيذ الهندسي والتطوير والتجارة، ضمن إطار مهني واحد." data-en="Connected disciplines combining engineering delivery, development and trade within one professional framework." data-ku="بواری پەیوەست بەیەکەوە کە جێبەجێکردنی ئەندازیاری، گەشەپێدان و بازرگانی لە چوارچێوەیەکی پیشەییدا کۆدەکەنەوە.">مجالات مترابطة تجمع بين التنفيذ الهندسي والتطوير والتجارة، ضمن إطار مهني واحد.</p></div><div class="services">
-<article class="service reveal"><div class="service-icon">⌂</div><h3 data-ar="المشاريع السكنية" data-en="Residential Projects" data-ku="پڕۆژە نیشتەجێبوونییەکان">المشاريع السكنية</h3><p data-ar="تصميم وتنفيذ الفلل والمنازل والمباني السكنية." data-en="Design and delivery of villas, homes and residential buildings." data-ku="دیزاین و جێبەجێکردنی ڤێلا، خانوو و بینای نیشتەجێبوون.">تصميم وتنفيذ الفلل والمنازل والمباني السكنية.</p></article>
-<article class="service reveal"><div class="service-icon">▤</div><h3 data-ar="الترميم وإعادة التطوير" data-en="Renovation & Redevelopment" data-ku="چاککردنەوە و گەشەپێدانەوە">الترميم وإعادة التطوير</h3><p data-ar="تأهيل المنازل القديمة وتحديث الواجهات والمساحات." data-en="Rehabilitation of older homes and renewal of façades and spaces." data-ku="نۆژەنکردنەوەی خانوو کۆنەکان و نوێکردنەوەی ڕووکار و شوێنەکان.">تأهيل المنازل القديمة وتحديث الواجهات والمساحات.</p></article>
-<article class="service reveal"><div class="service-icon">⌁</div><h3 data-ar="المشاريع الصناعية" data-en="Industrial Projects" data-ku="پڕۆژە پیشەسازییەکان">المشاريع الصناعية</h3><p data-ar="تصميم المنشآت الصناعية وتخطيط مرافق الإنتاج." data-en="Industrial facility design and production-facility planning." data-ku="دیزاینی دامەزراوە پیشەسازییەکان و پلان‌دانانی بەرهەمهێنان.">تصميم المنشآت الصناعية وتخطيط مرافق الإنتاج.</p></article>
-<article class="service reveal"><div class="service-icon">☼</div><h3 data-ar="حلول الطاقة الشمسية" data-en="Solar Energy Solutions" data-ku="چارەسەری وزەی خۆر">حلول الطاقة الشمسية</h3><p data-ar="توريد الألواح والإنفرترات والبطاريات ومستلزمات الأنظمة الشمسية." data-en="Supply of panels, inverters, batteries and solar-system components." data-ku="دابینکردنی پانێڵ، ئینڤێرتەر، باتری و پێداویستییەکانی سیستەمی خۆر.">توريد الألواح والإنفرترات والبطاريات ومستلزمات الأنظمة الشمسية.</p></article>
-</div></div></section>
-<section class="section navy" id="projects"><div class="wrap"><div class="head reveal"><div><div class="kicker" data-ar="معرض الأعمال" data-en="PROJECT PORTFOLIO" data-ku="پێشانگای کارەکان">معرض الأعمال</div><h2 data-ar="مشاريعنا ونماذج الأعمال" data-en="Projects & Work Concepts" data-ku="پڕۆژە و نموونەکانی کارمان">مشاريعنا ونماذج الأعمال</h2><div class="goldline"></div></div><p data-ar="مجموعة من النماذج التصورية التي توضح أنواع المشاريع والحلول التي يمكن أن تقدمها مرزم في عُمان والعراق." data-en="A selection of illustrative concepts showing the types of projects and solutions MIRZAM can deliver in Oman and Iraq." data-ku="کۆمەڵێک نموونەی وێنەیی کە جۆری پڕۆژە و چارەسەران پیشان دەدەن کە میرزام دەتوانێت لە عومان و عێراق پێشکەشیان بکات.">مجموعة من النماذج التصورية التي توضح أنواع المشاريع والحلول التي يمكن أن تقدمها مرزم في عُمان والعراق.</p></div>
-<div class="filters"><button class="filter active" data-filter="all" data-ar="الكل" data-en="All" data-ku="هەموو">الكل</button><button class="filter" data-filter="oman" data-ar="سلطنة عُمان" data-en="Oman" data-ku="عومان">سلطنة عُمان</button><button class="filter" data-filter="iraq" data-ar="العراق" data-en="Iraq" data-ku="عێراق">العراق</button><button class="filter" data-filter="contract" data-ar="المقاولات والتصميم" data-en="Contracting & Design" data-ku="گرێبەست و دیزاین">المقاولات والتصميم</button><button class="filter" data-filter="trade" data-ar="الاستيراد والتصدير" data-en="Import & Export" data-ku="هاوردە و هەناردە">الاستيراد والتصدير</button></div>
-<div class="projects">
-<article class="project reveal" data-cats="oman contract"><div class="project-img"><img src="assets/oman-villa-render.jpg" alt="تصور فيلا سكنية حديثة في عمان"><span class="project-tag" data-ar="سلطنة عُمان · نموذج تصوري" data-en="Oman · Concept Visual" data-ku="عومان · نموونەی وێنەیی">سلطنة عُمان · نموذج تصوري</span></div><div class="project-body"><div class="project-loc">OMAN · RESIDENTIAL</div><h3 data-ar="تصميم وتنفيذ فيلا سكنية" data-en="Residential Villa Design & Build" data-ku="دیزاین و جێبەجێکردنی ڤێلایەکی نیشتەجێبوون">تصميم وتنفيذ فيلا سكنية</h3><p data-ar="مشروع سكني متكامل يبدأ من الفكرة والمخططات المعمارية، مروراً بمراحل البناء والتشطيبات وصولاً إلى التسليم." data-en="An integrated residential concept from initial design and architectural plans through construction and finishing to handover." data-ku="نموونەیەکی تەواوی نیشتەجێبوون لە بیرۆکە و نەخشەی ئەندازیارییەوە تا قۆناغەکانی بیناسازی و تەواوکردن و ڕادەستکردن.">مشروع سكني متكامل يبدأ من الفكرة والمخططات المعمارية، مروراً بمراحل البناء والتشطيبات وصولاً إلى التسليم.</p><button class="more" data-detail="villa" data-ar="تفاصيل المشروع ←" data-en="Project Details →" data-ku="وردەکاری پڕۆژە ←">تفاصيل المشروع ←</button></div></article>
-<article class="project reveal" data-cats="oman contract"><div class="project-img"><img src="assets/oman-renovation-before-after.png" alt="مقارنة قبل وبعد ترميم منزل عماني"><span class="project-tag" data-ar="سلطنة عُمان · نموذج تصوري" data-en="Oman · Concept Visual" data-ku="عومان · نموونەی وێنەیی">سلطنة عُمان · نموذج تصوري</span></div><div class="project-body"><div class="project-loc">OMAN · RENOVATION</div><h3 data-ar="إعادة تطوير وترميم المنازل القديمة" data-en="Old Homes Renovation & Restoration" data-ku="چاککردنەوە و نۆژەنکردنەوەی خانوو کۆنەکان">إعادة تطوير وترميم المنازل القديمة</h3><p data-ar="تصور لتحويل منزل تقليدي قديم إلى مساحة مجددة تحافظ على الطابع المحلي وتستجيب لاحتياجات الاستخدام الحديث، مع عرض قبل وبعد." data-en="A concept transforming a traditional older home into a renewed space that respects local character while meeting modern needs, shown before and after." data-ku="نموونەی گۆڕینی خانوویەکی کۆنی نەریتی بۆ شوێنێکی نوێکراوە کە ڕەنگی ناوخۆیی دەپارێزێت و پێداویستییە نوێکان دابین دەکات، بە پیشاندانی پێش و دوای کار.">تصور لتحويل منزل تقليدي قديم إلى مساحة مجددة تحافظ على الطابع المحلي وتستجيب لاحتياجات الاستخدام الحديث، مع عرض قبل وبعد.</p><button class="more" data-detail="renovation" data-ar="تفاصيل المشروع ←" data-en="Project Details →" data-ku="وردەکاری پڕۆژە ←">تفاصيل المشروع ←</button></div></article>
-<article class="project reveal" data-cats="iraq contract"><div class="project-img"><img src="assets/iraq-brick-factory.png" alt="تصور معمل طوب صناعي في العراق"><span class="project-tag" data-ar="العراق · نموذج تصوري" data-en="Iraq · Concept Visual" data-ku="عێراق · نموونەی وێنەیی">العراق · نموذج تصوري</span></div><div class="project-body"><div class="project-loc">IRAQ · INDUSTRIAL</div><h3 data-ar="تصميم وتنفيذ معمل طوب" data-en="Brick Factory Design & Construction" data-ku="دیزاین و دروستکردنی کارگەی بلۆک">تصميم وتنفيذ معمل طوب</h3><p data-ar="تصور لمنشأة صناعية تشمل تخطيط خطوط الإنتاج ومناطق التصنيع والتخزين والحركة والخدمات المساندة." data-en="An industrial-facility concept covering production-line layout, manufacturing and storage zones, circulation and supporting services." data-ku="نموونەی دامەزراوەیەکی پیشەسازی کە پلان‌دانانی هێڵەکانی بەرهەمهێنان، شوێنی دروستکردن و کۆگاکردن و هاتوچۆ و خزمەتگوزارییەکان دەگرێتەوە.">تصور لمنشأة صناعية تشمل تخطيط خطوط الإنتاج ومناطق التصنيع والتخزين والحركة والخدمات المساندة.</p><button class="more" data-detail="factory" data-ar="تفاصيل المشروع ←" data-en="Project Details →" data-ku="وردەکاری پڕۆژە ←">تفاصيل المشروع ←</button></div></article>
-<article class="project reveal" data-cats="iraq contract"><div class="project-img"><img src="assets/iraq-chalet.png" alt="تصور شاليه حديث في العراق"><span class="project-tag" data-ar="العراق · نموذج تصوري" data-en="Iraq · Concept Visual" data-ku="عێراق · نموونەی وێنەیی">العراق · نموذج تصوري</span></div><div class="project-body"><div class="project-loc">IRAQ · HOSPITALITY</div><h3 data-ar="تصميم وتنفيذ شاليه" data-en="Chalet Design & Construction" data-ku="دیزاین و دروستکردنی شالیە">تصميم وتنفيذ شاليه</h3><p data-ar="تصور لمشروع ترفيهي يشمل المبنى الرئيسي والمسبح والمساحات الخارجية والحدائق والتصميم الداخلي." data-en="A leisure-development concept including the main building, pool, outdoor areas, landscaping and interior design." data-ku="نموونەی پڕۆژەیەکی پشوودان کە بینای سەرەکی، مەلەوانگە، شوێنی دەرەوە، باخچە و دیزاینی ناوەوە دەگرێتەوە.">تصور لمشروع ترفيهي يشمل المبنى الرئيسي والمسبح والمساحات الخارجية والحدائق والتصميم الداخلي.</p><button class="more" data-detail="chalet" data-ar="تفاصيل المشروع ←" data-en="Project Details →" data-ku="وردەکاری پڕۆژە ←">تفاصيل المشروع ←</button></div></article>
-<article class="project reveal" data-cats="iraq trade"><div class="project-img"><img src="assets/iraq-solar.png" alt="تصور أنظمة طاقة شمسية في العراق"><span class="project-tag" data-ar="العراق · نموذج تصوري" data-en="Iraq · Concept Visual" data-ku="عێراق · نموونەی وێنەیی">العراق · نموذج تصوري</span></div><div class="project-body"><div class="project-loc">IRAQ · SOLAR ENERGY</div><h3 data-ar="استيراد وتوريد أنظمة الطاقة الشمسية" data-en="Solar Systems Import & Supply" data-ku="هاوردە و دابینکردنی سیستەمی وزەی خۆر">استيراد وتوريد أنظمة الطاقة الشمسية</h3><p data-ar="توريد الألواح الشمسية والإنفرترات والبطاريات وهياكل التثبيت والكابلات وملحقات الأنظمة." data-en="Supply of photovoltaic panels, inverters, batteries, mounting structures, cables and system accessories." data-ku="دابینکردنی پانێڵی خۆر، ئینڤێرتەر، باتری، چوارچێوەی دامەزراندن، وایەر و پێداویستییەکانی سیستەم.">توريد الألواح الشمسية والإنفرترات والبطاريات وهياكل التثبيت والكابلات وملحقات الأنظمة.</p><button class="more" data-detail="solar" data-ar="تفاصيل النشاط ←" data-en="Activity Details →" data-ku="وردەکاری چالاکی ←">تفاصيل النشاط ←</button></div></article>
-<article class="project reveal" data-cats="trade"><div class="project-img"><img src="assets/iraq-brick-factory.png" alt="مواد ومعدات إنشائية للتوريد"><span class="project-tag" data-ar="عُمان والعراق · تصور تجاري" data-en="Oman & Iraq · Trade Concept" data-ku="عومان و عێراق · نموونەی بازرگانی">عُمان والعراق · تصور تجاري</span></div><div class="project-body"><div class="project-loc">OMAN & IRAQ · SUPPLY</div><h3 data-ar="توريد مواد ومعدات البناء" data-en="Building Materials & Equipment Supply" data-ku="دابینکردنی کەرەستە و ئامێری بیناسازی">توريد مواد ومعدات البناء</h3><p data-ar="مجال تجاري يشمل البحث عن الموردين وتنسيق استيراد مواد البناء والمعدات والمنتجات الصناعية حسب متطلبات المشاريع." data-en="A trading activity covering supplier sourcing and import coordination for construction materials, equipment and industrial products based on project needs." data-ku="چالاکییەکی بازرگانی کە دۆزینەوەی دابینکەر و ڕێکخستنی هاوردەی کەرەستەی بیناسازی و ئامێر و بەرهەمی پیشەسازی بە پێی پێداویستی پڕۆژەکان دەگرێتەوە.">مجال تجاري يشمل البحث عن الموردين وتنسيق استيراد مواد البناء والمعدات والمنتجات الصناعية حسب متطلبات المشاريع.</p><button class="more" data-detail="supply" data-ar="تفاصيل النشاط ←" data-en="Activity Details →" data-ku="وردەکاری چالاکی ←">تفاصيل النشاط ←</button></div></article>
-</div><p class="concept-note" data-ar="تنويه مهني: الصور المعروضة نماذج تصورية وتوضيحية أُعدّت لعرض مجالات العمل المقترحة، ولا تمثل بحد ذاتها إثباتاً على تنفيذ المشاريع أو امتلاك عقود لها. تُحدّث بيانات كل مشروع وموقعه وحالته عند اعتماد المعلومات الفعلية." data-en="Professional note: The images shown are illustrative concepts prepared to present potential work areas. They are not, by themselves, evidence of completed projects or awarded contracts. Each project's details, location and status should be updated once verified information is approved." data-ku="تێبینی پیشەیی: وێنەکان نموونەی وێنەیین بۆ پیشاندانی بواری کاری پێشنیارکراو. بە تەنها بەڵگەی جێبەجێکردنی پڕۆژە یان هەبوونی گرێبەست نین. وردەکاری و شوێن و دۆخی هەر پڕۆژەیەک دوای پشتڕاستکردنەوە نوێ دەکرێتەوە.">تنويه مهني: الصور المعروضة نماذج تصورية وتوضيحية أُعدّت لعرض مجالات العمل المقترحة، ولا تمثل بحد ذاتها إثباتاً على تنفيذ المشاريع أو امتلاك عقود لها. تُحدّث بيانات كل مشروع وموقعه وحالته عند اعتماد المعلومات الفعلية.</p>
-<div class="villa-detail" id="villaDetail"><div class="detail-image"><img src="assets/residential-plans.png" alt="لوحة المخططات المعمارية للفيلا السكنية"></div><div><div class="kicker" data-ar="من التصميم إلى التسليم" data-en="FROM DESIGN TO HANDOVER" data-ku="لە دیزاینەوە تا ڕادەستکردن">من التصميم إلى التسليم</div><h3 data-ar="المخططات ومراحل تنفيذ المنزل السكني" data-en="Residential Plans & Construction Stages" data-ku="نەخشە و قۆناغەکانی جێبەجێکردنی خانووی نیشتەجێبوون">المخططات ومراحل تنفيذ المنزل السكني</h3><p class="plan-label" data-ar="نموذج تصوري للمخططات والواجهات والمراحل" data-en="Illustrative plans, elevations and execution stages" data-ku="نموونەی وێنەیی نەخشە و ڕووکار و قۆناغەکانی جێبەجێکردن">نموذج تصوري للمخططات والواجهات والمراحل</p><div class="phases"><div class="phase"><span>01</span><strong data-ar="التصميم والمخططات" data-en="Design & Plans" data-ku="دیزاین و نەخشە">التصميم والمخططات</strong><small>Design & Planning</small></div><div class="phase"><span>02</span><strong data-ar="تهيئة الموقع والأساسات" data-en="Site & Foundations" data-ku="ئامادەکردنی شوێن و بناغە">تهيئة الموقع والأساسات</strong><small>Site Preparation</small></div><div class="phase"><span>03</span><strong data-ar="الهيكل الإنشائي" data-en="Structural Works" data-ku="کاری پێکهاتەیی">الهيكل الإنشائي</strong><small>Structure</small></div><div class="phase"><span>04</span><strong data-ar="أعمال البناء والتمديدات" data-en="Masonry & MEP" data-ku="بیناسازی و دامەزراندنەکان">أعمال البناء والتمديدات</strong><small>Building & Services</small></div><div class="phase"><span>05</span><strong data-ar="التشطيبات" data-en="Finishing" data-ku="تەواوکردن">التشطيبات</strong><small>Interior & Exterior</small></div><div class="phase"><span>06</span><strong data-ar="التسليم النهائي" data-en="Handover" data-ku="ڕادەستکردنی کۆتایی">التسليم النهائي</strong><small>Final Handover</small></div></div></div></div>
-</div></section>
-<section class="section ivory"><div class="wrap"><div class="head reveal"><div><div class="kicker" data-ar="منهجية العمل" data-en="OUR APPROACH" data-ku="شێوازی کارمان">منهجية العمل</div><h2 data-ar="كيف ننظر إلى كل مشروع" data-en="How We Approach Every Project" data-ku="چۆن سەیری هەر پڕۆژەیەک دەکەین">كيف ننظر إلى كل مشروع</h2><div class="goldline"></div></div></div><div class="approach"><article class="approach-card reveal"><div class="num">01</div><h3 data-ar="فهم المتطلبات" data-en="Understand" data-ku="تێگەیشتن">فهم المتطلبات</h3><p data-ar="دراسة احتياجات المشروع والموقع والهدف والميزانية قبل تحديد نطاق العمل." data-en="Reviewing the project's needs, site, objectives and budget before defining scope." data-ku="پێداویستییەکان، شوێن، ئامانج و بودجەی پڕۆژە دەخوێنینەوە پێش دیاریکردنی سنووری کار.">دراسة احتياجات المشروع والموقع والهدف والميزانية قبل تحديد نطاق العمل.</p></article><article class="approach-card reveal"><div class="num">02</div><h3 data-ar="التصميم والتخطيط" data-en="Design & Plan" data-ku="دیزاین و پلان">التصميم والتخطيط</h3><p data-ar="إعداد التصورات والمخططات وتنسيق الحلول الفنية والتجارية المناسبة." data-en="Preparing concepts and plans, coordinating suitable technical and commercial solutions." data-ku="ئامادەکردنی بیرۆکە و نەخشە و ڕێکخستنی چارەسەری گونجاوی تەکنیکی و بازرگانی.">إعداد التصورات والمخططات وتنسيق الحلول الفنية والتجارية المناسبة.</p></article><article class="approach-card reveal"><div class="num">03</div><h3 data-ar="التنفيذ والمتابعة" data-en="Deliver & Follow Up" data-ku="جێبەجێکردن و بەدواداچوون">التنفيذ والمتابعة</h3><p data-ar="متابعة خطوات العمل والتنسيق بين الأطراف والاهتمام بجودة المخرجات." data-en="Following work stages, coordinating stakeholders and focusing on output quality." data-ku="بەدواداچوونی قۆناغەکانی کار، هاوئاهەنگی لەنێوان لایەنەکان و گرنگیدان بە کوالێتی.">متابعة خطوات العمل والتنسيق بين الأطراف والاهتمام بجودة المخرجات.</p></article></div></div></section>
-<section class="section" id="contact"><div class="wrap"><div class="head reveal"><div><div class="kicker" data-ar="لنبقَ على تواصل" data-en="LET'S CONNECT" data-ku="با پەیوەندی بگرین">لنبقَ على تواصل</div><h2 data-ar="تواصل مع مرزم للاستثمار" data-en="Contact MIRZAM INVESTMENT" data-ku="پەیوەندی بە میرزام بۆ وەبەرهێنانەوە">تواصل مع مرزم للاستثمار</h2><div class="goldline"></div></div><p data-ar="للاستفسارات وفرص التعاون وتفاصيل المشاريع، يسعدنا تواصلكم." data-en="For enquiries, collaboration opportunities and project discussions, we would be pleased to hear from you." data-ku="بۆ پرسیار، دەرفەتی هاوبەشی و گفتوگۆی پڕۆژەکان، بە خۆشحاڵییەوە وەڵامتان دەدەینەوە.">للاستفسارات وفرص التعاون وتفاصيل المشاريع، يسعدنا تواصلكم.</p></div><div class="contact"><div class="contact-card reveal"><h3 data-ar="معلومات التواصل" data-en="Contact Details" data-ku="زانیاری پەیوەندی">معلومات التواصل</h3><div class="contact-row"><span data-ar="سلطنة عُمان" data-en="Oman" data-ku="عومان">سلطنة عُمان</span><a href="https://wa.me/96879199117">+968 79199117</a></div><div class="contact-row"><span data-ar="العراق" data-en="Iraq" data-ku="عێراق">العراق</span><a href="https://wa.me/9647706822228">+964 7706822228</a></div><div class="contact-row"><span data-ar="المقر" data-en="Base" data-ku="ناوەند">المقر</span><strong data-ar="مسقط، سلطنة عُمان" data-en="Muscat, Sultanate of Oman" data-ku="مەسقەت، سلطەنتی عومان">مسقط، سلطنة عُمان</strong></div></div><div class="contact-card reveal"><h3 data-ar="ابدأ محادثة" data-en="Start a Conversation" data-ku="گفتوگۆیەک دەست پێ بکە">ابدأ محادثة</h3><p data-ar="اختر جهة التواصل المناسبة للتواصل مع فريق مرزم." data-en="Choose the relevant contact channel to reach the MIRZAM team." data-ku="ئەو ڕێگایە هەڵبژێرە کە گونجاوە بۆ پەیوەندی بە تیمی میرزامەوە.">اختر جهة التواصل المناسبة للتواصل مع فريق مرزم.</p><div class="hero-actions"><a class="btn gold" href="https://wa.me/96879199117" target="_blank" rel="noopener" data-ar="واتساب عُمان" data-en="Oman WhatsApp" data-ku="واتساپی عومان">واتساب عُمان</a><a class="btn ghost" style="color:var(--navy)" href="https://wa.me/9647706822228" target="_blank" rel="noopener" data-ar="واتساب العراق" data-en="Iraq WhatsApp" data-ku="واتساپی عێراق">واتساب العراق</a></div></div></div></div></section>
+<section class="hero" id="home">
+ <div class="container">
+  <div class="hero-content reveal">
+   <div class="eyebrow" data-t="eyebrow">مرزم للاستثمار ش.ش.و</div>
+   <h1 data-t="heroTitle">نحو مشاريع أقوى<br><span>وبنية تحتية أفضل</span></h1>
+   <p data-t="heroDesc">شركة استثمارية تعمل في مجالات المقاولات والإنشاءات والتصاميم والاستيراد والتصدير، برؤية تركز على التخطيط المدروس وجودة التنفيذ وبناء علاقات طويلة الأمد.</p>
+   <div class="hero-buttons">
+    <a href="#projects" class="btn btn-gold" data-t="explore">استكشف مشاريعنا ←</a>
+    <a href="#contact" class="btn btn-outline" data-t="contactUs">تواصل مع الشركة</a>
+   </div>
+   <div class="hero-note" data-t="heroNote">CONSTRUCTION · ENGINEERING · INVESTMENT · TRADE</div>
+  </div>
+ </div>
+</section>
+
+<section class="stats">
+ <div class="container stats-grid">
+  <div class="stat"><strong>01</strong><span data-t="stat1">رؤية استثمارية طويلة الأمد</span></div>
+  <div class="stat"><strong>03</strong><span data-t="stat2">مجالات عمل رئيسية</span></div>
+  <div class="stat"><strong>02</strong><span data-t="stat3">أسواق عمل: العراق وعُمان</span></div>
+  <div class="stat"><strong>360°</strong><span data-t="stat4">من التخطيط إلى التنفيذ</span></div>
+ </div>
+</section>
+
+<section class="section" id="about">
+ <div class="container about-grid">
+  <div class="about-photo reveal">
+   <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1100&q=85" alt="Modern residential architecture">
+   <div class="photo-label" data-t="photoLabel">رؤية تتجاوز حدود اليوم</div>
+  </div>
+  <div class="about-copy reveal">
+   <div class="eyebrow" data-t="aboutEyebrow">من نحن</div>
+   <h2 data-t="aboutTitle">استثمار برؤية واضحة، وتنفيذ بمعايير راسخة.</h2>
+   <p data-t="aboutDesc">مرزم للاستثمار شركة تسعى إلى تطوير مشاريع نوعية في قطاعات المقاولات والإنشاءات والتجارة الدولية. نؤمن بأن نجاح المشروع يبدأ من فهم الاحتياج، مروراً بالتخطيط الدقيق، وصولاً إلى التنفيذ المنظم وبناء قيمة مستدامة.</p>
+   <p data-t="aboutDesc2">نعمل برؤية تربط بين الفرص الاستثمارية في سلطنة عُمان والعراق، مع الاهتمام بالجودة والشفافية والشراكات المهنية.</p>
+   <div class="about-values">
+    <div class="value"><strong data-t="value1">الجودة</strong><span data-t="value1d">معايير واضحة في كل مرحلة</span></div>
+    <div class="value"><strong data-t="value2">الالتزام</strong><span data-t="value2d">مسؤولية في العمل والوقت</span></div>
+    <div class="value"><strong data-t="value3">التطوير</strong><span data-t="value3d">حلول عملية ورؤية مستقبلية</span></div>
+    <div class="value"><strong data-t="value4">الشراكة</strong><span data-t="value4d">علاقات تقوم على الثقة</span></div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="section services" id="services">
+ <div class="container">
+  <div class="section-head reveal">
+   <div><div class="eyebrow" data-t="servicesEyebrow">مجالات العمل</div><h2 data-t="servicesTitle">حلول متكاملة لفرص متنوعة</h2></div>
+   <p data-t="servicesDesc">من الإنشاءات والتطوير العقاري إلى التجارة والاستيراد، نعمل على تحويل الأفكار والاحتياجات إلى مشاريع مدروسة.</p>
+  </div>
+  <div class="services-grid">
+   <article class="service"><div class="service-number">01</div><h3 data-t="s1">المقاولات والإنشاءات</h3><p data-t="s1d">تنفيذ المشاريع السكنية والتجارية والأعمال الإنشائية والتطوير العمراني.</p></article>
+   <article class="service"><div class="service-number">02</div><h3 data-t="s2">التصاميم والحلول الهندسية</h3><p data-t="s2d">التصاميم المعمارية والمخططات وتنسيق متطلبات المشروع ومراحله.</p></article>
+   <article class="service"><div class="service-number">03</div><h3 data-t="s3">الترميم وإعادة التطوير</h3><p data-t="s3d">تجديد المباني والمنازل القديمة ورفع كفاءتها وتحسين مساحاتها.</p></article>
+   <article class="service"><div class="service-number">04</div><h3 data-t="s4">المشاريع الصناعية</h3><p data-t="s4d">دراسة وتصميم وتنفيذ المنشآت الصناعية ومعامل مواد البناء.</p></article>
+   <article class="service"><div class="service-number">05</div><h3 data-t="s5">الاستيراد والتصدير</h3><p data-t="s5d">توفير المعدات والمواد والمنتجات وربط الموردين بالأسواق المستهدفة.</p></article>
+   <article class="service"><div class="service-number">06</div><h3 data-t="s6">الطاقة والحلول المستدامة</h3><p data-t="s6d">استيراد وتوريد الألواح الشمسية ومكونات أنظمة الطاقة المتجددة.</p></article>
+  </div>
+ </div>
+</section>
+
+<section class="section projects" id="projects">
+ <div class="container">
+  <div class="section-head reveal">
+   <div><div class="eyebrow" data-t="projectsEyebrow">نماذج المشاريع</div><h2 data-t="projectsTitle">مساحات تتحول إلى قيمة</h2></div>
+   <p data-t="projectsDesc">مجموعة من النماذج التصورية والأعمال المقترحة التي تعكس مجالات اهتمام الشركة في عُمان والعراق.</p>
+  </div>
+  <div class="filters">
+   <button class="filter active" data-filter="all" data-t="all">جميع المشاريع</button>
+   <button class="filter" data-filter="oman" data-t="oman">سلطنة عُمان</button>
+   <button class="filter" data-filter="iraq" data-t="iraq">العراق</button>
+   <button class="filter" data-filter="trade" data-t="trade">التجارة والطاقة</button>
+  </div>
+  <div class="projects-grid">
+   <article class="project-card" data-category="oman">
+    <div class="project-image"><img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=900&q=85" alt="Villa design"><span class="project-tag" data-t="concept">تصور تصميمي</span></div>
+    <div class="project-info"><small>OMAN · RESIDENTIAL</small><h3 data-t="p1">تصميم وتنفيذ منزل سكني</h3><p data-t="p1d">تصور لفيلا سكنية عصرية في سلطنة عُمان، من المخططات المعمارية إلى مراحل التنفيذ والتشطيبات.</p><a class="project-link" href="#process" data-t="details">اكتشف مراحل المشروع ↗</a></div>
+   </article>
+   <article class="project-card" data-category="oman">
+    <div class="project-image"><img src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=900&q=85" alt="Home renovation"><span class="project-tag" data-t="concept">تصور تصميمي</span></div>
+    <div class="project-info"><small>OMAN · RENOVATION</small><h3 data-t="p2">ترميم وإعادة تطوير المنازل</h3><p data-t="p2d">نماذج تصورية لتحديث المنازل القديمة، وتحسين الواجهات والمساحات الداخلية والوظائف.</p><a class="project-link" href="#process" data-t="details">اكتشف مراحل المشروع ↗</a></div>
+   </article>
+   <article class="project-card" data-category="iraq">
+    <div class="project-image"><img src="https://images.unsplash.com/photo-1518005020951-eccb494ad742?auto=format&fit=crop&w=900&q=85" alt="Industrial building"><span class="project-tag" data-t="concept">تصور مشروع</span></div>
+    <div class="project-info"><small>IRAQ · INDUSTRIAL</small><h3 data-t="p3">تصميم وتنفيذ معمل طوب</h3><p data-t="p3d">تصور لمنشأة صناعية لإنتاج الطوب، يشمل تخطيط الموقع ومناطق الإنتاج والتخزين والخدمات.</p><a class="project-link" href="#contact" data-t="details">استفسر عن المشروع ↗</a></div>
+   </article>
+   <article class="project-card" data-category="iraq">
+    <div class="project-image"><img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=900&q=85" alt="Chalet design"><span class="project-tag" data-t="concept">تصور تصميمي</span></div>
+    <div class="project-info"><small>IRAQ · HOSPITALITY</small><h3 data-t="p4">تصميم وتنفيذ شاليه</h3><p data-t="p4d">تصور لشاليه عصري في العراق مع مساحات خارجية ومرافق للراحة والاستجمام.</p><a class="project-link" href="#contact" data-t="details">استفسر عن المشروع ↗</a></div>
+   </article>
+   <article class="project-card" data-category="trade">
+    <div class="project-image"><img src="https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=900&q=85" alt="Solar panels"><span class="project-tag" data-t="tradeTag">توريد واستيراد</span></div>
+    <div class="project-info"><small>IRAQ · SOLAR ENERGY</small><h3 data-t="p5">حلول ومعدات الطاقة الشمسية</h3><p data-t="p5d">استيراد وتوريد الألواح الشمسية ومكونات الأنظمة وحلول الطاقة المتجددة للسوق العراقي.</p><a class="project-link" href="#contact" data-t="details">استفسر عن التوريد ↗</a></div>
+   </article>
+   <article class="project-card" data-category="trade">
+    <div class="project-image"><img src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=900&q=85" alt="Industrial equipment"><span class="project-tag" data-t="tradeTag">توريد وتجارة</span></div>
+    <div class="project-info"><small>INTERNATIONAL · TRADE</small><h3 data-t="p6">المعدات والمواد الإنشائية</h3><p data-t="p6d">توفير مواد البناء والمعدات والمنتجات الصناعية وفق احتياجات المشاريع والأسواق.</p><a class="project-link" href="#contact" data-t="details">استفسر عن التوريد ↗</a></div>
+   </article>
+  </div>
+  <p style="font-size:11px;color:#aab7c5;line-height:2;margin-top:25px" data-t="disclaimer">ملاحظة: الصور المعروضة والنماذج الواردة هنا لأغراض العرض التصوري والتوضيح، ولا تمثل بالضرورة مشاريع منفذة أو صور مواقع فعلية تابعة للشركة.</p>
+ </div>
+</section>
+
+<section class="section" id="process">
+ <div class="container">
+  <div class="section-head reveal">
+   <div><div class="eyebrow" data-t="processEyebrow">منهجية التنفيذ</div><h2 data-t="processTitle">من الفكرة إلى التسليم</h2></div>
+   <p data-t="processDesc">في المشاريع السكنية والإنشائية، نرتب مراحل العمل بصورة واضحة لضمان فهم المتطلبات ومتابعة التنفيذ.</p>
+  </div>
+  <div class="process-grid">
+   <div class="process-item"><strong>01</strong><h3 data-t="step1">دراسة الموقع والاحتياج</h3><p data-t="step1d">فهم متطلبات العميل، ودراسة الأرض والموقع والاحتياجات الوظيفية.</p></div>
+   <div class="process-item"><strong>02</strong><h3 data-t="step2">المخططات والتصميم</h3><p data-t="step2d">إعداد التصاميم المعمارية والمخططات وتنسيق المتطلبات الهندسية.</p></div>
+   <div class="process-item"><strong>03</strong><h3 data-t="step3">التنفيذ والإنشاء</h3><p data-t="step3d">تنظيم مراحل الأعمال الإنشائية ومتابعة الجودة والتقدم في الموقع.</p></div>
+   <div class="process-item"><strong>04</strong><h3 data-t="step4">التشطيبات والتسليم</h3><p data-t="step4d">استكمال الأعمال النهائية ومراجعة التفاصيل والتسليم وفق الاتفاق.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="section import">
+ <div class="container import-grid">
+  <div class="import-photo reveal"><img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1000&q=85" alt="Business and trade"></div>
+  <div class="import-copy reveal">
+   <div class="eyebrow" data-t="tradeEyebrow">التجارة والاستيراد والتصدير</div>
+   <h2 data-t="tradeTitle">نربط الأسواق بالفرص.</h2>
+   <p data-t="tradeDesc">نسعى إلى تطوير أنشطة الاستيراد والتصدير وتوفير المنتجات والمعدات التي تدعم قطاعات الإنشاءات والطاقة والصناعة، مع التركيز على اختيار الموردين وفهم احتياجات السوق.</p>
+   <div class="import-points">
+    <div class="import-point" data-t="trade1">الألواح الشمسية</div>
+    <div class="import-point" data-t="trade2">أنظمة الطاقة ومكوناتها</div>
+    <div class="import-point" data-t="trade3">المواد الإنشائية</div>
+    <div class="import-point" data-t="trade4">المعدات الصناعية</div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="section approach" id="approach">
+ <div class="container">
+  <div class="section-head reveal">
+   <div><div class="eyebrow" data-t="approachEyebrow">لماذا مرزم</div><h2 data-t="approachTitle">شراكة تقوم على الوضوح</h2></div>
+   <p data-t="approachDesc">نعمل على بناء علاقات مهنية طويلة الأمد، ونضع التخطيط والتنظيم والجودة في صميم كل فرصة.</p>
+  </div>
+  <div class="approach-grid">
+   <div class="approach-card"><div class="service-number">01</div><h3 data-t="a1">رؤية استراتيجية</h3><p data-t="a1d">فهم أهداف المشروع وربطها بخطة عمل واضحة وقابلة للتطوير.</p></div>
+   <div class="approach-card"><div class="service-number">02</div><h3 data-t="a2">تنظيم وشفافية</h3><p data-t="a2d">تحديد نطاق العمل والمتطلبات ومراحل التنفيذ بصورة واضحة.</p></div>
+   <div class="approach-card"><div class="service-number">03</div><h3 data-t="a3">قيمة مستدامة</h3><p data-t="a3d">الاهتمام بجودة المخرجات وبناء حلول تحقق قيمة على المدى الطويل.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="section" id="contact">
+ <div class="container contact-grid">
+  <div class="contact-copy reveal">
+   <div class="eyebrow" data-t="contactEyebrow">تواصل معنا</div>
+   <h2 data-t="contactTitle">لنتحدث عن مشروعك القادم.</h2>
+   <p data-t="contactDesc">سواء كنت تبحث عن شريك لمشروع إنشائي أو فرصة توريد أو تعاون تجاري، يسعدنا استقبال استفسارك.</p>
+   <div class="contact-details">
+    <div class="contact-detail"><small data-t="locationLabel">نطاق العمل</small><strong data-t="location">سلطنة عُمان · العراق</strong></div>
+    <div class="contact-detail"><small>EMAIL</small><strong>info@mirzam.com</strong></div>
+    <div class="contact-detail"><small data-t="businessLabel">النشاط</small><strong data-t="business">الاستثمار · المقاولات · التجارة</strong></div>
+   </div>
+  </div>
+  <form class="contact-card reveal" id="contactForm">
+   <h3 data-t="formTitle">أرسل استفسارك</h3>
+   <label data-t="nameLabel">الاسم</label>
+   <input id="name" required placeholder="Your name">
+   <label data-t="emailLabel">البريد الإلكتروني أو الهاتف</label>
+   <input id="email" required placeholder="Email or phone">
+   <label data-t="subjectLabel">نوع الاستفسار</label>
+   <select id="subject">
+    <option value="Construction">المقاولات والإنشاءات</option>
+    <option value="Renovation">الترميم والتطوير</option>
+    <option value="Import and Export">الاستيراد والتصدير</option>
+    <option value="Solar Energy">الطاقة الشمسية</option>
+    <option value="Other">أخرى</option>
+   </select>
+   <label data-t="messageLabel">تفاصيل الاستفسار</label>
+   <textarea id="message" required placeholder="Tell us about your project"></textarea>
+   <button class="btn btn-gold" type="submit" style="width:100%" data-t="send">إرسال الاستفسار ↗</button>
+   <p style="font-size:10px;color:#aeb9c5" data-t="formNote">سيتم فتح تطبيق البريد لإرسال رسالتك بعد الضغط على الزر.</p>
+  </form>
+ </div>
+</section>
 </main>
-<div class="modal" id="projectModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle"><div class="modal-panel"><button class="modal-close" id="modalClose" aria-label="Close">×</button><div class="kicker" data-ar="تفاصيل النشاط" data-en="PROJECT DETAILS" data-ku="وردەکاری پڕۆژە">تفاصيل النشاط</div><h3 id="modalTitle"></h3><p id="modalBody"></p><div class="modal-stage" id="modalStage"></div></div></div>
-<footer class="footer"><div class="wrap footer-inner"><a class="brand" href="#home"><span class="brand-mark">M</span><span><span class="brand-name">MIRZAM</span><span class="brand-sub">INVESTMENT</span></span></a><p data-ar="مرزم للاستثمار ش.ش.و · من الفكرة إلى القيمة." data-en="MIRZAM INVESTMENT S.P.C. · From Concept to Value." data-ku="میرزام بۆ وەبەرهێنان · لە بیرۆکەوە بۆ بەها.">مرزم للاستثمار ش.ش.و · من الفكرة إلى القيمة.</p><p>© <span id="year"></span> MIRZAM INVESTMENT</p></div><div class="wrap disclaimer" data-ar="جميع الصور المعروضة لأغراض التصور والتعريف بالخدمات، ما لم يُذكر خلاف ذلك صراحةً." data-en="All displayed images are illustrative visuals for presenting services unless explicitly stated otherwise." data-ku="هەموو وێنە پیشاندراوەکان بۆ نموونە و ناساندنی خزمەتگوزارییەکانن، مەگەر بە ڕوونی شتێکی تر بنووسرێت.">جميع الصور المعروضة لأغراض التصور والتعريف بالخدمات، ما لم يُذكر خلاف ذلك صراحةً.</div></footer>
+
+<footer>
+ <div class="container">
+  <div class="footer-top">
+   <a class="brand" href="#home"><span class="brand-mark">M</span><span class="brand-name"><strong>MIRZAM</strong><small>INVESTMENT</small></span></a>
+   <p data-t="footerDesc">مرزم للاستثمار ش.ش.و | رؤية استثمارية، حلول عملية، وشراكات مستدامة.</p>
+  </div>
+  <div class="footer-bottom">
+   <span>© <span id="year"></span> MIRZAM INVESTMENT S.P.C.</span>
+   <span data-t="rights">جميع الحقوق محفوظة</span>
+  </div>
+ </div>
+</footer>
+
 <script>
-const langButtons=[...document.querySelectorAll('.lang')];let currentLang='ar';
-function setLanguage(lang){currentLang=lang;document.documentElement.lang=lang;document.documentElement.dir=lang==='ar'||lang==='ku'?'rtl':'ltr';document.querySelectorAll('[data-ar]').forEach(el=>{const value=el.dataset[lang];if(value!==undefined)el.textContent=value});langButtons.forEach(b=>b.classList.toggle('active',b.dataset.lang===lang));}
-langButtons.forEach(b=>b.addEventListener('click',()=>setLanguage(b.dataset.lang)));
-const nav=document.getElementById('navlinks');document.getElementById('hamb').addEventListener('click',()=>nav.classList.toggle('open'));nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>nav.classList.remove('open')));
-document.querySelectorAll('.filter').forEach(btn=>btn.addEventListener('click',()=>{document.querySelectorAll('.filter').forEach(x=>x.classList.remove('active'));btn.classList.add('active');const f=btn.dataset.filter;document.querySelectorAll('.project').forEach(card=>{const cats=card.dataset.cats.split(' ');card.classList.toggle('hide',f!=='all'&&!cats.includes(f));});}));
-const projectDetails={
- villa:{ar:['تصميم وتنفيذ فيلا سكنية','نموذج متكامل يوضح تطوير الفكرة والمخططات المعمارية والواجهات والمقاطع، ثم مراحل تهيئة الموقع والأساسات والهيكل والبناء والتمديدات والتشطيبات والتسليم.','المراحل: التصميم والمخططات ← الأساسات ← الهيكل الإنشائي ← البناء والتمديدات ← التشطيبات ← التسليم.'],en:['Residential Villa Design & Build','An integrated concept showing the design, architectural plans, elevations and sections, followed by site preparation, foundations, structure, masonry, services, finishing and handover.','Stages: Design & Plans → Foundations → Structure → Masonry & Services → Finishing → Handover.'],ku:['دیزاین و جێبەجێکردنی ڤێلایەکی نیشتەجێبوون','نموونەیەکی تەواو کە بیرۆکە و نەخشەی ئەندازیاری و ڕووکار و بەشەکان پیشان دەدات، پاشان ئامادەکردنی شوێن و بناغە و پێکهاتە و بیناسازی و تەواوکردن.','قۆناغەکان: دیزاین و نەخشە ← بناغە ← پێکهاتە ← بیناسازی و دامەزراندنەکان ← تەواوکردن ← ڕادەستکردن.']},
- renovation:{ar:['إعادة تطوير وترميم المنازل القديمة','تصور لأعمال فحص الحالة القائمة، ومعالجة الأضرار، وتجديد الواجهات والأسطح، وتحسين المساحات الداخلية والخدمات مع الحفاظ على السمات المعمارية المحلية.','نطاق العمل: التقييم ← المعالجة والترميم ← تجديد الواجهات ← تحديث الداخل والخدمات.'],en:['Old Homes Renovation & Restoration','A concept covering condition assessment, repairs, façade and roof renewal, and interior and services upgrades while respecting local architectural character.','Scope: Assessment → Repairs & Restoration → Façade Renewal → Interior & Services Upgrade.'],ku:['چاککردنەوە و نۆژەنکردنەوەی خانوو کۆنەکان','نموونەی کارەکانی هەڵسەنگاندنی دۆخی ئێستا، چاککردنەوەی زیانەکان، نوێکردنەوەی ڕووکار و سەربان و باشترکردنی ناوەوە و خزمەتگوزارییەکان بە پاراستنی تایبەتمەندییە ناوخۆییەکان.','مەودای کار: هەڵسەنگاندن ← چاککردنەوە ← نوێکردنەوەی ڕووکار ← نوێکردنەوەی ناوەوە و خزمەتگوزارییەکان.']},
- factory:{ar:['تصميم وتنفيذ معمل طوب','تصور أولي لمنشأة صناعية في العراق يشمل تخطيط الموقع، مناطق المواد الأولية، خط الإنتاج، مناطق التجفيف أو المعالجة، التخزين، التحميل والخدمات المساندة.','عناصر التصميم: تخطيط الموقع، تدفق المواد، خطوط الإنتاج، التخزين والسلامة.'],en:['Brick Factory Design & Construction','An initial industrial-facility concept in Iraq covering site planning, raw-material areas, production line, curing or drying zones, storage, loading and support services.','Design elements: Site layout, material flow, production lines, storage and safety.'],ku:['دیزاین و دروستکردنی کارگەی بلۆک','نموونەی سەرەتایی دامەزراوەیەکی پیشەسازی لە عێراق کە پلان‌دانانی شوێن، شوێنی ماددەی خاو، هێڵی بەرهەمهێنان، وشککردنەوە، کۆگاکردن و خزمەتگوزارییەکان دەگرێتەوە.','توخمەکانی دیزاین: پلان‌دانانی شوێن، ڕەوتی ماددە، هێڵی بەرهەمهێنان، کۆگاکردن و سەلامەتی.']},
- chalet:{ar:['تصميم وتنفيذ شاليه','تصور لمشروع ترفيهي في العراق يشمل المبنى الرئيسي، مناطق الجلوس، المسبح، الحدائق، المساحات الخارجية، الإضاءة والتصميم الداخلي.','عناصر المشروع: التصميم المعماري، اللاندسكيب، المسبح، الإنارة والتشطيبات.'],en:['Chalet Design & Construction','A leisure-development concept in Iraq including the main building, seating areas, pool, gardens, outdoor spaces, lighting and interior design.','Project elements: Architecture, landscape, pool, lighting and finishes.'],ku:['دیزاین و دروستکردنی شالیە','نموونەی پڕۆژەیەکی پشوودان لە عێراق کە بینای سەرەکی، شوێنی دانیشتن، مەلەوانگە، باخچە، شوێنی دەرەوە، ڕووناکی و دیزاینی ناوەوە دەگرێتەوە.','توخمەکانی پڕۆژە: دیزاینی ئەندازیاری، باخچە، مەلەوانگە، ڕووناکی و تەواوکردن.']},
- solar:{ar:['استيراد وتوريد أنظمة الطاقة الشمسية','نشاط تجاري مقترح لتوريد الألواح الكهروضوئية والإنفرترات والبطاريات وهياكل التثبيت والكابلات وملحقات الأنظمة إلى السوق العراقي.','فئات المنتجات: الألواح، الإنفرترات، البطاريات، الهياكل وملحقات التوصيل.'],en:['Solar Systems Import & Supply','A proposed trading activity supplying photovoltaic panels, inverters, batteries, mounting structures, cables and system accessories to the Iraqi market.','Product categories: Panels, inverters, batteries, mounting structures and connection accessories.'],ku:['هاوردە و دابینکردنی سیستەمی وزەی خۆر','چالاکییەکی بازرگانی پێشنیارکراو بۆ دابینکردنی پانێڵی فۆتۆڤۆڵتاییک، ئینڤێرتەر، باتری، چوارچێوەی دامەزراندن، وایەر و پێداویستییەکان بۆ بازاڕی عێراق.','جۆرەکانی بەرهەم: پانێڵ، ئینڤێرتەر، باتری، چوارچێوە و پێداویستییەکانی پەیوەندی.']},
- supply:{ar:['توريد مواد ومعدات البناء','مجال تجاري لتنسيق توريد مواد البناء والمعدات والمنتجات الصناعية، واختيار الموردين وترتيب الشحن وفق مواصفات واحتياجات كل مشروع.','الخدمات: البحث عن الموردين، تنسيق التوريد، مطابقة المواصفات وترتيب الشحن.'],en:['Building Materials & Equipment Supply','A trading area coordinating construction materials, equipment and industrial products, supplier selection and shipping arrangements to match project specifications and needs.','Services: Supplier sourcing, supply coordination, specification matching and shipping arrangements.'],ku:['دابینکردنی کەرەستە و ئامێری بیناسازی','بواری بازرگانی بۆ ڕێکخستنی دابینکردنی کەرەستەی بیناسازی و ئامێر و بەرهەمی پیشەسازی، هەڵبژاردنی دابینکەر و ڕێکخستنی گواستنەوە بە پێی پێداویستی پڕۆژە.','خزمەتگوزارییەکان: دۆزینەوەی دابینکەر، ڕێکخستنی دابینکردن، گونجاندنی تایبەتمەندی و گواستنەوە.']}
+const translations={
+ar:{
+home:"الرئيسية",about:"عن الشركة",services:"خدماتنا",projects:"المشاريع",approach:"منهجيتنا",contact:"تواصل معنا",
+eyebrow:"مرزم للاستثمار ش.ش.و",heroTitle:'نحو مشاريع أقوى<br><span>وبنية تحتية أفضل</span>',
+heroDesc:"شركة استثمارية تعمل في مجالات المقاولات والإنشاءات والتصاميم والاستيراد والتصدير، برؤية تركز على التخطيط المدروس وجودة التنفيذ وبناء علاقات طويلة الأمد.",
+explore:"استكشف مشاريعنا ←",contactUs:"تواصل مع الشركة",heroNote:"CONSTRUCTION · ENGINEERING · INVESTMENT · TRADE",
+stat1:"رؤية استثمارية طويلة الأمد",stat2:"مجالات عمل رئيسية",stat3:"أسواق عمل: العراق وعُمان",stat4:"من التخطيط إلى التنفيذ",
+photoLabel:"رؤية تتجاوز حدود اليوم",aboutEyebrow:"من نحن",aboutTitle:"استثمار برؤية واضحة، وتنفيذ بمعايير راسخة.",
+aboutDesc:"مرزم للاستثمار شركة تسعى إلى تطوير مشاريع نوعية في قطاعات المقاولات والإنشاءات والتجارة الدولية. نؤمن بأن نجاح المشروع يبدأ من فهم الاحتياج، مروراً بالتخطيط الدقيق، وصولاً إلى التنفيذ المنظم وبناء قيمة مستدامة.",
+aboutDesc2:"نعمل برؤية تربط بين الفرص الاستثمارية في سلطنة عُمان والعراق، مع الاهتمام بالجودة والشفافية والشراكات المهنية.",
+value1:"الجودة",value1d:"معايير واضحة في كل مرحلة",value2:"الالتزام",value2d:"مسؤولية في العمل والوقت",value3:"التطوير",value3d:"حلول عملية ورؤية مستقبلية",value4:"الشراكة",value4d:"علاقات تقوم على الثقة",
+servicesEyebrow:"مجالات العمل",servicesTitle:"حلول متكاملة لفرص متنوعة",servicesDesc:"من الإنشاءات والتطوير العقاري إلى التجارة والاستيراد، نعمل على تحويل الأفكار والاحتياجات إلى مشاريع مدروسة.",
+s1:"المقاولات والإنشاءات",s1d:"تنفيذ المشاريع السكنية والتجارية والأعمال الإنشائية والتطوير العمراني.",s2:"التصاميم والحلول الهندسية",s2d:"التصاميم المعمارية والمخططات وتنسيق متطلبات المشروع ومراحله.",s3:"الترميم وإعادة التطوير",s3d:"تجديد المباني والمنازل القديمة ورفع كفاءتها وتحسين مساحاتها.",s4:"المشاريع الصناعية",s4d:"دراسة وتصميم وتنفيذ المنشآت الصناعية ومعامل مواد البناء.",s5:"الاستيراد والتصدير",s5d:"توفير المعدات والمواد والمنتجات وربط الموردين بالأسواق المستهدفة.",s6:"الطاقة والحلول المستدامة",s6d:"استيراد وتوريد الألواح الشمسية ومكونات أنظمة الطاقة المتجددة.",
+projectsEyebrow:"نماذج المشاريع",projectsTitle:"مساحات تتحول إلى قيمة",projectsDesc:"مجموعة من النماذج التصورية والأعمال المقترحة التي تعكس مجالات اهتمام الشركة في عُمان والعراق.",
+all:"جميع المشاريع",oman:"سلطنة عُمان",iraq:"العراق",trade:"التجارة والطاقة",concept:"تصور تصميمي",tradeTag:"توريد واستيراد",
+p1:"تصميم وتنفيذ منزل سكني",p1d:"تصور لفيلا سكنية عصرية في سلطنة عُمان، من المخططات المعمارية إلى مراحل التنفيذ والتشطيبات.",
+p2:"ترميم وإعادة تطوير المنازل",p2d:"نماذج تصورية لتحديث المنازل القديمة، وتحسين الواجهات والمساحات الداخلية والوظائف.",
+p3:"تصميم وتنفيذ معمل طوب",p3d:"تصور لمنشأة صناعية لإنتاج الطوب، يشمل تخطيط الموقع ومناطق الإنتاج والتخزين والخدمات.",
+p4:"تصميم وتنفيذ شاليه",p4d:"تصور لشاليه عصري في العراق مع مساحات خارجية ومرافق للراحة والاستجمام.",
+p5:"حلول ومعدات الطاقة الشمسية",p5d:"استيراد وتوريد الألواح الشمسية ومكونات الأنظمة وحلول الطاقة المتجددة للسوق العراقي.",
+p6:"المعدات والمواد الإنشائية",p6d:"توفير مواد البناء والمعدات والمنتجات الصناعية وفق احتياجات المشاريع والأسواق.",
+details:"اكتشف التفاصيل ↗",disclaimer:"ملاحظة: الصور المعروضة والنماذج الواردة هنا لأغراض العرض التصوري والتوضيح، ولا تمثل بالضرورة مشاريع منفذة أو صور مواقع فعلية تابعة للشركة.",
+processEyebrow:"منهجية التنفيذ",processTitle:"من الفكرة إلى التسليم",processDesc:"في المشاريع السكنية والإنشائية، نرتب مراحل العمل بصورة واضحة لضمان فهم المتطلبات ومتابعة التنفيذ.",
+step1:"دراسة الموقع والاحتياج",step1d:"فهم متطلبات العميل، ودراسة الأرض والموقع والاحتياجات الوظيفية.",
+step2:"المخططات والتصميم",step2d:"إعداد التصاميم المعمارية والمخططات وتنسيق المتطلبات الهندسية.",
+step3:"التنفيذ والإنشاء",step3d:"تنظيم مراحل الأعمال الإنشائية ومتابعة الجودة والتقدم في الموقع.",
+step4:"التشطيبات والتسليم",step4d:"استكمال الأعمال النهائية ومراجعة التفاصيل والتسليم وفق الاتفاق.",
+tradeEyebrow:"التجارة والاستيراد والتصدير",tradeTitle:"نربط الأسواق بالفرص.",tradeDesc:"نسعى إلى تطوير أنشطة الاستيراد والتصدير وتوفير المنتجات والمعدات التي تدعم قطاعات الإنشاءات والطاقة والصناعة، مع التركيز على اختيار الموردين وفهم احتياجات السوق.",
+trade1:"الألواح الشمسية",trade2:"أنظمة الطاقة ومكوناتها",trade3:"المواد الإنشائية",trade4:"المعدات الصناعية",
+approachEyebrow:"لماذا مرزم",approachTitle:"شراكة تقوم على الوضوح",approachDesc:"نعمل على بناء علاقات مهنية طويلة الأمد، ونضع التخطيط والتنظيم والجودة في صميم كل فرصة.",
+a1:"رؤية استراتيجية",a1d:"فهم أهداف المشروع وربطها بخطة عمل واضحة وقابلة للتطوير.",a2:"تنظيم وشفافية",a2d:"تحديد نطاق العمل والمتطلبات ومراحل التنفيذ بصورة واضحة.",a3:"قيمة مستدامة",a3d:"الاهتمام بجودة المخرجات وبناء حلول تحقق قيمة على المدى الطويل.",
+contactEyebrow:"تواصل معنا",contactTitle:"لنتحدث عن مشروعك القادم.",contactDesc:"سواء كنت تبحث عن شريك لمشروع إنشائي أو فرصة توريد أو تعاون تجاري، يسعدنا استقبال استفسارك.",
+locationLabel:"نطاق العمل",location:"سلطنة عُمان · العراق",businessLabel:"النشاط",business:"الاستثمار · المقاولات · التجارة",
+formTitle:"أرسل استفسارك",nameLabel:"الاسم",emailLabel:"البريد الإلكتروني أو الهاتف",subjectLabel:"نوع الاستفسار",messageLabel:"تفاصيل الاستفسار",send:"إرسال الاستفسار ↗",formNote:"سيتم فتح تطبيق البريد لإرسال رسالتك بعد الضغط على الزر.",
+footerDesc:"مرزم للاستثمار ش.ش.و | رؤية استثمارية، حلول عملية، وشراكات مستدامة.",rights:"جميع الحقوق محفوظة"
+},
+en:{
+home:"Home",about:"About",services:"Services",projects:"Projects",approach:"Our Approach",contact:"Contact",
+eyebrow:"MIRZAM INVESTMENT S.P.C.",heroTitle:'Building stronger projects<br><span>for a better future</span>',
+heroDesc:"An investment company operating in contracting, construction, design, import and export, guided by thoughtful planning, quality execution and long-term partnerships.",
+explore:"Explore Our Projects →",contactUs:"Contact Us",heroNote:"CONSTRUCTION · ENGINEERING · INVESTMENT · TRADE",
+stat1:"Long-term investment vision",stat2:"Core business sectors",stat3:"Markets: Iraq & Oman",stat4:"From planning to execution",
+photoLabel:"A vision beyond today",aboutEyebrow:"WHO WE ARE",aboutTitle:"Clear vision. Disciplined execution.",
+aboutDesc:"Mirzam Investment seeks to develop distinctive opportunities across contracting, construction and international trade. We believe successful projects begin with understanding, careful planning and organised execution.",
+aboutDesc2:"Our vision connects investment opportunities in the Sultanate of Oman and Iraq, with a focus on quality, transparency and professional partnerships.",
+value1:"Quality",value1d:"Clear standards at every stage",value2:"Commitment",value2d:"Responsibility in work and time",value3:"Development",value3d:"Practical and forward-looking solutions",value4:"Partnership",value4d:"Relationships built on trust",
+servicesEyebrow:"WHAT WE DO",servicesTitle:"Integrated solutions for diverse opportunities",servicesDesc:"From construction and property development to international trade, we turn requirements into considered projects.",
+s1:"Contracting & Construction",s1d:"Residential, commercial and general construction projects.",s2:"Design & Engineering",s2d:"Architectural concepts, drawings and project coordination.",s3:"Renovation & Redevelopment",s3d:"Renewal of existing buildings, homes and interior spaces.",s4:"Industrial Projects",s4d:"Planning and development of industrial facilities and building-material plants.",s5:"Import & Export",s5d:"Sourcing equipment, materials and products for target markets.",s6:"Energy Solutions",s6d:"Supply and import of solar panels and renewable energy components.",
+projectsEyebrow:"PROJECT PORTFOLIO",projectsTitle:"Spaces transformed into value",projectsDesc:"Conceptual project examples reflecting areas of interest in Oman and Iraq.",
+all:"All Projects",oman:"Oman",iraq:"Iraq",trade:"Trade & Energy",concept:"Design Concept",tradeTag:"Supply & Trade",
+p1:"Residential Villa Design & Construction",p1d:"A contemporary Omani villa concept, from architectural drawings to construction and finishing stages.",
+p2:"Home Renovation & Redevelopment",p2d:"Concepts for renewing older homes, improving façades, interiors and functionality.",
+p3:"Brick Manufacturing Plant",p3d:"An industrial facility concept including site layout, production, storage and service areas.",
+p4:"Chalet Design & Construction",p4d:"A modern chalet concept in Iraq with outdoor spaces and leisure facilities.",
+p5:"Solar Energy Equipment & Solutions",p5d:"Import and supply of solar panels, system components and renewable energy solutions for Iraq.",
+p6:"Construction Materials & Equipment",p6d:"Sourcing building materials, equipment and industrial products for project requirements.",
+details:"Explore details ↗",disclaimer:"Note: Images and project examples are illustrative concepts. They do not necessarily represent completed projects or actual company project-site photographs.",
+processEyebrow:"OUR PROCESS",processTitle:"From concept to handover",processDesc:"A structured approach to residential and construction projects, ensuring clarity at every stage.",
+step1:"Site & Requirements",step1d:"Understanding client needs, site conditions and functional requirements.",
+step2:"Planning & Design",step2d:"Architectural concepts, drawings and coordination of engineering requirements.",
+step3:"Construction & Execution",step3d:"Organising construction stages and monitoring quality and progress.",
+step4:"Finishing & Handover",step4d:"Completing final works, reviewing details and handing over as agreed.",
+tradeEyebrow:"INTERNATIONAL TRADE",tradeTitle:"Connecting markets with opportunity.",tradeDesc:"We aim to develop import and export activities and source products supporting construction, energy and industry, with attention to supplier selection and market needs.",
+trade1:"Solar panels",trade2:"Energy systems & components",trade3:"Construction materials",trade4:"Industrial equipment",
+approachEyebrow:"WHY MIRZAM",approachTitle:"Partnership built on clarity",approachDesc:"We seek long-term professional relationships, placing planning, organisation and quality at the heart of every opportunity.",
+a1:"Strategic Vision",a1d:"Understanding project goals and connecting them to a clear, scalable plan.",a2:"Structure & Transparency",a2d:"Clear scope, requirements and execution stages.",a3:"Sustainable Value",a3d:"Focusing on quality outcomes and lasting value.",
+contactEyebrow:"GET IN TOUCH",contactTitle:"Let's discuss your next project.",contactDesc:"Whether you seek a construction partner, a supply opportunity or a trade collaboration, we welcome your enquiry.",
+locationLabel:"Markets",location:"Sultanate of Oman · Iraq",businessLabel:"Business",business:"Investment · Contracting · Trade",
+formTitle:"Send an Enquiry",nameLabel:"Name",emailLabel:"Email or phone",subjectLabel:"Enquiry type",messageLabel:"Message",send:"Send Enquiry →",formNote:"Your email application will open to send your enquiry.",
+footerDesc:"Mirzam Investment S.P.C. | Investment vision, practical solutions and lasting partnerships.",rights:"All rights reserved"
+},
+ku:{
+home:"سەرەتا",about:"دەربارەی کۆمپانیا",services:"خزمەتگوزارییەکان",projects:"پڕۆژەکان",approach:"شێوازی کارمان",contact:"پەیوەندیمان پێوە بکە",
+eyebrow:"میرزام بۆ وەبەرهێنان",heroTitle:'بەرەو پڕۆژەی بەهێزتر<br><span>و داهاتوویەکی باشتر</span>',
+heroDesc:"کۆمپانیایەکی وەبەرهێنان کە لە بواری گرێبەست، بیناسازی، دیزاین، هاوردە و هەناردە کار دەکات، بە پشتبەستن بە پلانێکی ورد و جێبەجێکردنی کوالێتی.",
+explore:"بینینی پڕۆژەکان ←",contactUs:"پەیوەندیمان پێوە بکە",heroNote:"CONSTRUCTION · ENGINEERING · INVESTMENT · TRADE",
+stat1:"دیدگای وەبەرهێنانی درێژخایەن",stat2:"بوارە سەرەکییەکانی کار",stat3:"بازاڕەکان: عێراق و عومان",stat4:"لە پلانەوە بۆ جێبەجێکردن",
+photoLabel:"دیدگایەک بۆ داهاتوو",aboutEyebrow:"دەربارەی ئێمە",aboutTitle:"دیدگایەکی ڕوون و جێبەجێکردنێکی بەهێز.",
+aboutDesc:"میرزام بۆ وەبەرهێنان هەوڵ دەدات پڕۆژەی جیاواز لە بواری گرێبەست، بیناسازی و بازرگانی نێودەوڵەتی پەرەپێبدات. سەرکەوتنی پڕۆژە بە تێگەیشتن و پلان و جێبەجێکردنی ڕێکخراو دەست پێدەکات.",
+aboutDesc2:"دیدگاکەمان دەرفەتەکانی وەبەرهێنان لە عومان و عێراق پێکەوە دەبەستێتەوە، لەگەڵ گرنگیدان بە کوالێتی و شەفافیەت.",
+value1:"کوالێتی",value1d:"ستانداردی ڕوون لە هەموو قۆناغێک",value2:" پابەندبوون",value2d:"بەرپرسیارێتی لە کار و کات",value3:"پەرەپێدان",value3d:"چارەسەری کرداری و دیدگای داهاتوو",value4:"هاوبەشی",value4d:"پەیوەندی لەسەر بنەمای متمانە",
+servicesEyebrow:"بوارەکانی کار",servicesTitle:"چارەسەری تەواو بۆ دەرفەتی جۆراوجۆر",servicesDesc:"لە بیناسازی و گەشەپێدانی خانووبەرەوە تا بازرگانی نێودەوڵەتی، پێداویستییەکان دەکەینە پڕۆژەیەکی پلان بۆ داڕێژراو.",
+s1:"گرێبەست و بیناسازی",s1d:"جێبەجێکردنی پڕۆژەی نیشتەجێبوون و بازرگانی و بیناسازی.",s2:"دیزاین و چارەسەری ئەندازیاری",s2d:"دیزاینی بینایی و نەخشە و ڕێکخستنی پێداویستییەکانی پڕۆژە.",s3:"چاکسازی و نوێکردنەوە",s3d:"نوێکردنەوەی بینا و خانووی کۆن و باشترکردنی شوێنەکان.",s4:"پڕۆژە پیشەسازییەکان",s4d:"پلان و گەشەپێدانی دامەزراوە پیشەسازییەکان و کارگەی ماددەی بیناسازی.",s5:"هاوردە و هەناردە",s5d:"دابینکردنی ئامێر و ماددە و بەرهەم بۆ بازاڕەکان.",s6:"چارەسەری وزە",s6d:"هاوردە و دابینکردنی پانێڵی خۆری و پێکهاتەکانی وزەی نوێبووەوە.",
+projectsEyebrow:"کۆمەڵەی پڕۆژەکان",projectsTitle:"شوێنەکان دەکەینە بەها",projectsDesc:"نموونەی دیزاین و بیرۆکەی پڕۆژەکان لە عومان و عێراق.",
+all:"هەموو پڕۆژەکان",oman:"عومان",iraq:"عێراق",trade:"بازرگانی و وزە",concept:"نموونەی دیزاین",tradeTag:"دابینکردن و بازرگانی",
+p1:"دیزاین و دروستکردنی خانووی نیشتەجێبوون",p1d:"نموونەی ڤێلایەکی مۆدێرن لە عومان، لە نەخشەوە تا قۆناغەکانی دروستکردن و تەواوکردن.",
+p2:"چاکسازی و نوێکردنەوەی خانوو",p2d:"نموونەی نوێکردنەوەی خانووی کۆن و باشترکردنی ڕووکار و ناوەوەی خانوو.",
+p3:"دیزاین و جێبەجێکردنی کارگەی خشت",p3d:"نموونەی دامەزراوەیەکی پیشەسازی بۆ بەرهەمهێنانی خشت و شوێنی بەرهەمهێنان و کۆگاکان.",
+p4:"دیزاین و جێبەجێکردنی شالیە",p4d:"نموونەی شالیەیەکی مۆدێرن لە عێراق لەگەڵ شوێنی دەرەوە و پێداویستییەکانی پشوودان.",
+p5:"چارەسەری وزەی خۆری",p5d:"هاوردە و دابینکردنی پانێڵی خۆری و پێکهاتەکانی سیستەم بۆ بازاڕی عێراق.",
+p6:"ئامێر و ماددەی بیناسازی",p6d:"دابینکردنی ماددەی بیناسازی و ئامێری پیشەسازی بەپێی پێداویستییەکان.",
+details:"بینینی وردەکاری ↗",disclaimer:"تێبینی: وێنە و نموونەکان بۆ پیشاندانی بیرۆکە و دیزاینن و بە پێویستی نوێنەرایەتی پڕۆژەی تەواوکراو یان شوێنی ڕاستەقینەی کۆمپانیا ناکەن.",
+processEyebrow:"شێوازی جێبەجێکردن",processTitle:"لە بیرۆکەوە تا تەسلیمکردن",processDesc:"قۆناغەکانی کار بە ڕوونی ڕێکدەخەین بۆ دڵنیابوون لە تێگەیشتن و چاودێری جێبەجێکردن.",
+step1:"توێژینەوەی شوێن و پێداویستی",step1d:"تێگەیشتن لە داواکارییەکان و بارودۆخی زەوی و شوێن.",step2:"نەخشە و دیزاین",step2d:"ئامادەکردنی دیزاینی بینایی و نەخشە و پێداویستی ئەندازیاری.",step3:"جێبەجێکردن و دروستکردن",step3d:"ڕێکخستنی قۆناغەکانی بیناسازی و چاودێری کوالێتی.",step4:"تەواوکردن و تەسلیمکردن",step4d:"تەواوکردنی کارەکان و پێداچوونەوە و تەسلیمکردن.",
+tradeEyebrow:"بازرگانی نێودەوڵەتی",tradeTitle:"بازاڕەکان بە دەرفەتەکان دەبەستینەوە.",tradeDesc:"هەوڵ دەدەین چالاکی هاوردە و هەناردە پەرەپێبدەین و بەرهەم و ئامێری پێویست بۆ بیناسازی و وزە و پیشەسازی دابین بکەین.",
+trade1:"پانێڵی خۆری",trade2:"سیستەمی وزە و پێکهاتەکان",trade3:"ماددەی بیناسازی",trade4:"ئامێری پیشەسازی",
+approachEyebrow:"بۆچی میرزام",approachTitle:"هاوبەشی لەسەر بنەمای ڕوونی",approachDesc:"پەیوەندی پیشەیی درێژخایەن دروست دەکەین و پلان و ڕێکخستن و کوالێتی دەخەینە ناوەندی کارمان.",
+a1:"دیدگای ستراتیژی",a1d:"ئامانجەکانی پڕۆژە دەناسین و بە پلانێکی ڕوون دەیبەستینەوە.",a2:"ڕێکخستن و شەفافیەت",a2d:"دیاریکردنی سنووری کار و پێداویستی و قۆناغەکان.",a3:"بەهای بەردەوام",a3d:"گرنگیدان بە کوالێتی و بەهای درێژخایەن.",
+contactEyebrow:"پەیوەندیمان پێوە بکە",contactTitle:"با دەربارەی پڕۆژەی داهاتووت بدوێین.",contactDesc:"بۆ هاوبەشی لە پڕۆژەی بیناسازی یان دابینکردن یان بازرگانی، بەخێرهاتنی داواکارییەکانتان دەکەین.",
+locationLabel:"بازاڕەکان",location:"عومان · عێراق",businessLabel:"چالاکی",business:"وەبەرهێنان · گرێبەست · بازرگانی",
+formTitle:"داواکارییەک بنێرە",nameLabel:"ناو",emailLabel:"ئیمەیڵ یان ژمارەی تەلەفۆن",subjectLabel:"جۆری داواکاری",messageLabel:"وردەکاری",send:"ناردنی داواکاری ←",formNote:"بەرنامەی ئیمەیڵ دەکرێتەوە بۆ ناردنی پەیامەکەت.",
+footerDesc:"میرزام بۆ وەبەرهێنان | دیدگای وەبەرهێنان، چارەسەری کرداری و هاوبەشی بەردەوام.",rights:"هەموو مافەکان پارێزراون"
+}
 };
-const modal=document.getElementById('projectModal');function closeModal(){modal.classList.remove('open')}document.getElementById('modalClose').addEventListener('click',closeModal);modal.addEventListener('click',e=>{if(e.target===modal)closeModal()});document.addEventListener('keydown',e=>{if(e.key==='Escape')closeModal()});document.querySelectorAll('[data-detail]').forEach(btn=>btn.addEventListener('click',()=>{const d=projectDetails[btn.dataset.detail]?.[currentLang]||projectDetails[btn.dataset.detail]?.ar;if(!d)return;document.getElementById('modalTitle').textContent=d[0];document.getElementById('modalBody').textContent=d[1];document.getElementById('modalStage').textContent=d[2];modal.classList.add('open')}));
-const observer=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');observer.unobserve(e.target)}}),{threshold:.12});document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));document.getElementById('year').textContent=new Date().getFullYear();
+
+let currentLang="ar";
+const langBtn=document.getElementById("langBtn");
+
+function setLanguage(lang){
+ currentLang=lang;
+ const rtl=lang!=="en";
+ document.documentElement.lang=lang;
+ document.documentElement.dir=rtl?"rtl":"ltr";
+ document.body.lang=lang;
+ document.querySelectorAll("[data-t]").forEach(el=>{
+  const key=el.dataset.t;
+  if(translations[lang][key]!==undefined) el.innerHTML=translations[lang][key];
+ });
+ langBtn.textContent=lang==="ar"?"ENGLISH":lang==="en"?"کوردی":"العربية";
+ document.querySelectorAll(".contact-card input,.contact-card textarea").forEach(el=>{
+  el.style.textAlign=rtl?"right":"left";
+ });
+}
+
+langBtn.addEventListener("click",()=>{
+ const next=currentLang==="ar"?"en":currentLang==="en"?"ku":"ar";
+ setLanguage(next);
+});
+
+document.getElementById("menuBtn").addEventListener("click",()=>{
+ document.getElementById("navLinks").classList.toggle("open");
+});
+document.querySelectorAll(".nav-links a").forEach(a=>{
+ a.addEventListener("click",()=>document.getElementById("navLinks").classList.remove("open"));
+});
+
+document.querySelectorAll(".filter").forEach(btn=>{
+ btn.addEventListener("click",()=>{
+  document.querySelectorAll(".filter").forEach(b=>b.classList.remove("active"));
+  btn.classList.add("active");
+  const category=btn.dataset.filter;
+  document.querySelectorAll(".project-card").forEach(card=>{
+   card.style.display=(category==="all"||card.dataset.category===category)?"":"none";
+  });
+ });
+});
+
+const observer=new IntersectionObserver(entries=>{
+ entries.forEach(entry=>{
+  if(entry.isIntersecting){
+   entry.target.classList.add("visible");
+   observer.unobserve(entry.target);
+  }
+ });
+},{threshold:.12});
+document.querySelectorAll(".reveal").forEach(el=>observer.observe(el));
+
+document.getElementById("contactForm").addEventListener("submit",e=>{
+ e.preventDefault();
+ const name=document.getElementById("name").value;
+ const email=document.getElementById("email").value;
+ const subject=document.getElementById("subject").value;
+ const message=document.getElementById("message").value;
+ const body=`Name: ${name}\nContact: ${email}\nSubject: ${subject}\n\n${message}`;
+ window.location.href=`mailto:info@mirzam.com?subject=${encodeURIComponent("Mirzam Website Enquiry")}&body=${encodeURIComponent(body)}`;
+});
+document.getElementById("year").textContent=new Date().getFullYear();
 </script>
-</body></html>
+</body>
+</html>
